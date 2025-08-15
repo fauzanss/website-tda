@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Surat Penawaran Harga - PT. TRANSFORMASI DIGITAL ABADI</title>
+  <style>
+    @media print {
+      body {
+        margin: 0;
+      }
+
+      .no-print {
+        display: none !important;
+      }
+
+      .page-break {
+        page-break-before: always;
+      }
+
+      .letterhead-logo {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .signature-image {
+        background: transparent !important;
+        mix-blend-mode: multiply;
+        filter: contrast(1.1) brightness(1.1);
+        -webkit-print-color-adjust: exact;
+        margin-left: 20px;
+        print-color-adjust: exact;
+      }
+
+      /* Hide browser header and footer */
+      @page {
+        margin: 0;
+        size: A4;
+      }
+
+      /* Additional print optimizations */
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+      }
+
+      .container {
+        box-shadow: none;
+        margin: 0;
+        padding: 20px;
+      }
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Times New Roman', serif;
+      line-height: 1.1;
+      color: #333;
+      background: white;
+      padding: 10px;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: white;
+      padding: 20px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .letterhead {
+      text-align: center;
+      border-bottom: 3px solid #2c3e50;
+      padding-bottom: 10px;
+      margin-bottom: 15px;
+    }
+
+    .letterhead-content {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 25px;
+      flex-wrap: wrap;
+      max-width: 100%;
+    }
+
+    .letterhead-logo {
+      width: 80px;
+      height: auto;
+      flex-shrink: 0;
+    }
+
+    .letterhead-text {
+      text-align: left;
+      flex: 1;
+    }
+
+    .company-tagline {
+      font-size: 14px;
+      font-style: italic;
+      color: #e74c3c;
+      margin-bottom: 5px;
+      font-weight: 500;
+    }
+
+    .company-name {
+      font-size: 20px;
+      font-weight: bold;
+      color: #2c3e50;
+      margin-bottom: 8px;
+    }
+
+    .company-address {
+      font-size: 12px;
+      color: #555;
+      line-height: 1.2;
+    }
+
+    .company-contact {
+      font-size: 11px;
+      color: #666;
+      margin-top: 3px;
+    }
+
+    .document-info {
+      margin-bottom: 15px;
+    }
+
+    .info-row {
+      display: flex;
+      margin-bottom: 3px;
+    }
+
+    .info-label {
+      width: 120px;
+      font-weight: bold;
+      color: #2c3e50;
+    }
+
+    .info-value {
+      flex: 1;
+    }
+
+    .recipient {
+      margin-bottom: 15px;
+    }
+
+    .recipient-title {
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    .content {
+      margin-bottom: 15px;
+    }
+
+    .table-container {
+      margin: 10px 0;
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 10px 0;
+    }
+
+    th,
+    td {
+      border: 1px solid #ddd;
+      padding: 6px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f9fa;
+      font-weight: bold;
+      color: #2c3e50;
+    }
+
+    .text-center {
+      text-align: center;
+    }
+
+    .text-right {
+      text-align: right;
+    }
+
+    .signature-section {
+      margin-top: 20px;
+      text-align: left;
+    }
+
+    .signature-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .signature-left {
+      flex: 1;
+    }
+
+    .signature-right {
+      flex: 1;
+      text-align: right;
+    }
+
+    .signature-line {
+      margin-top: 5px;
+      border-top: 1px solid #333;
+      width: 200px;
+    }
+
+    .signature-image {
+      width: 120px;
+      height: auto;
+      margin-bottom: 10px;
+      margin-left: 30px;
+      display: block;
+      background: transparent;
+      mix-blend-mode: multiply;
+      filter: contrast(1.1) brightness(1.1);
+    }
+
+    .print-button {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      background: #2c3e50;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .print-button:hover {
+      background: #34495e;
+    }
+
+    .section-title {
+      font-weight: bold;
+      color: #2c3e50;
+      margin: 10px 0 5px 0;
+    }
+
+    .list-item {
+      margin: 2px 0;
+      padding-left: 15px;
+    }
+
+    .total-row {
+      font-weight: bold;
+      background-color: #f8f9fa;
+    }
+  </style>
+</head>
+
+<body>
+  <button class="print-button no-print" onclick="exportToPDF()">
+    🖨️ Print/Export PDF
+  </button>
+
+  <div class="container">
+    <!-- Letterhead -->
+    <div class="letterhead">
+      <div class="letterhead-content">
+        <img src="tda-logo-transparent.png" alt="TDA Logo" class="letterhead-logo">
+        <div class="letterhead-text">
+          <div class="company-name">PT. TRANSFORMASI DIGITAL ABADI</div>
+          <div class="company-address">
+            Ruko Acropolis Blok C9 No. 10, Legenda Wisata Nagrak, Gunung Putri, Bogor, Jawa Barat
+          </div>
+          <div class="company-contact">
+            Telp. +62 812-8458-2835 | Email: realdi_saputra@transdgital.id
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Document Information -->
+    <div class="document-info">
+      <div class="info-row">
+        <div class="info-label">Nomor</div>
+        <div class="info-value">: SPH/TDA/081/2025</div>
+      </div>
+      <div class="info-row">
+        <div class="info-label">Tanggal</div>
+        <div class="info-value">: 13 Agustus 2025</div>
+      </div>
+      <div class="info-row">
+        <div class="info-label">Perihal</div>
+        <div class="info-value">: Penawaran Harga H3C MSR2630E-X1</div>
+      </div>
+    </div>
+
+    <!-- Recipient -->
+    <div class="recipient">
+      <div class="recipient-title">Kepada</div>
+      <div>Yth. Bapak Bondan</div>
+      <div>PT Netciti</div>
+      <div>Di Tempat</div>
+    </div>
+
+    <!-- Content -->
+    <div class="content">
+      <p>Dengan hormat,</p>
+
+      <p>Bersama ini kami dari PT Transformasi Digital Abadi selaku partner resmi Netciti, mengajukan penawaran harga
+        sebagai berikut:</p>
+
+      <!-- Price Table -->
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th class="text-center">No</th>
+              <th>Nama Barang</th>
+              <th class="text-center">Qty</th>
+              <th class="text-right">Harga Satuan (Rp)</th>
+              <th class="text-right">Total (Rp)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="text-center">1</td>
+              <td>H3C MSR2630E-X1</td>
+              <td class="text-center">1</td>
+              <td class="text-right">10.087.902</td>
+              <td class="text-right">10.087.902</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Offer Notes -->
+      <div class="section-title">Catatan Penawaran:</div>
+      <div class="list-item">• Warranty 1 tahun</div>
+      <div class="list-item">• Technical Support Center (TSC) support (E-mail & Hotline) 24x7</div>
+      <div class="list-item">• Online self-help Support</div>
+      <div class="list-item">• Advanced Hardware Replacement NBD 9x5</div>
+      <div class="list-item">• Software Support (Bug)</div>
+
+      <!-- Additional Information -->
+      <div class="section-title">Keterangan Tambahan:</div>
+      <div class="list-item">• Waktu pengiriman: ± 6–8 minggu setelah PO diterima.</div>
+      <div class="list-item">• Masa berlaku penawaran: 15 hari.</div>
+      <div class="list-item">• Pembayaran: CBD (Cash Before Delivery).</div>
+
+      <p style="margin-top: 15px;">
+        Demikian penawaran ini kami sampaikan, besar harapan kami untuk dapat bekerja sama dalam pengadaan ini. Atas
+        perhatian dan kerja samanya, kami ucapkan terima kasih.
+      </p>
+    </div>
+
+    <!-- Signature Section -->
+    <div class="signature-section">
+      <div class="signature-content">
+        <div class="signature-left">
+          <div>Hormat kami,</div>
+          <div style="margin-top: 15px; font-weight: bold;">PT Transformasi Digital Abadi</div>
+          <img src="tanda-tangan.png" alt="Tanda Tangan" class="signature-image">
+          <div class="signature-line"></div>
+          <div style="margin-top: 5px;">Realdi Saputra</div>
+          <div>Head of Sales</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function exportToPDF() {
+      // Set custom filename for PDF export
+      const filename = 'SPH/TDA/081/2025 - Netciti.pdf';
+
+      // Create a temporary link element
+      const link = document.createElement('a');
+      link.href = 'data:application/pdf;base64,';
+      link.download = filename;
+
+      // Print settings to hide headers and footers
+      const printSettings = {
+        silent: false,
+        printBackground: true,
+        color: true,
+        margin: {
+          marginType: 'none',
+          top: 0,
+          bottom: 0,
+          left: 0,
+          right: 0
+        },
+        landscape: false,
+        pagesPerSheet: 1,
+        collate: false,
+        copies: 1,
+        header: '',
+        footer: ''
+      };
+
+      // Trigger print dialog with optimized settings
+      window.print();
+
+      // Note: The actual filename will be set by the browser's print dialog
+      // This is a fallback for browsers that support it
+      console.log('Exporting PDF with filename:', filename);
+    }
+
+    // Additional print optimization when page loads
+    window.addEventListener('beforeprint', function () {
+      // Hide any browser UI elements
+      document.body.style.margin = '0';
+      document.body.style.padding = '0';
+    });
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,634 @@
+// Language configuration
+const translations = {
+  id: {
+    // Navigation
+    'Beranda': 'Beranda',
+    'Tentang': 'Tentang',
+    'Layanan': 'Layanan',
+    'Proses': 'Proses',
+    'Mitra': 'Mitra',
+    'Kontak': 'Kontak',
+
+    // Hero Section
+    'YOUR DIGITAL TRANSFORMATION PARTNER': 'YOUR DIGITAL TRANSFORMATION PARTNER',
+    'Perusahaan teknologi informasi yang berkomitmen untuk mendorong transformasi digital di Indonesia. Berdiri dengan visi menjadi mitra terpercaya dalam solusi teknologi terdepan.': 'Perusahaan teknologi informasi yang berkomitmen untuk mendorong transformasi digital di Indonesia. Berdiri dengan visi menjadi mitra terpercaya dalam solusi teknologi terdepan.',
+    'Tahun Berdiri': 'Tahun Berdiri',
+    'Nomor SKT': 'Nomor SKT',
+    'Pelajari Lebih Lanjut': 'Pelajari Lebih Lanjut',
+    'Portfolio': 'Portfolio',
+    'Download Portfolio': 'Download Portfolio',
+
+    // Hero Visual Cards
+    'Digital Innovation': 'Inovasi Digital',
+    'Network Solutions': 'Solusi Jaringan',
+
+    // About Section
+    'Visi & Misi': 'Visi & Misi',
+    'VISI': 'VISI',
+    'Menjadi perusahaan teknologi terdepan yang mengakselerasi transformasi digital di Indonesia, memberikan solusi IT yang inovatif dan terpercaya untuk mendukung kesuksesan bisnis di era digital.': 'Menjadi perusahaan teknologi terdepan yang mengakselerasi transformasi digital di Indonesia, memberikan solusi IT yang inovatif dan terpercaya untuk mendukung kesuksesan bisnis di era digital.',
+    'Memberikan Solusi IT Terpadu': 'Memberikan Solusi IT Terpadu',
+    'Menyediakan layanan hardware dan software yang berkualitas tinggi dengan dukungan teknis profesional': 'Menyediakan layanan hardware dan software yang berkualitas tinggi dengan dukungan teknis profesional',
+    'Mendorong Transformasi Digital': 'Mendorong Transformasi Digital',
+    'Mengimplementasikan teknologi ERP dan sistem informasi terdepan untuk produktivitas optimal': 'Mengimplementasikan teknologi ERP dan sistem informasi terdepan untuk produktivitas optimal',
+    'Mengembangkan Software & Aplikasi': 'Mengembangkan Software & Aplikasi',
+    'Membangun solusi teknologi custom yang inovatif untuk mendukung efisiensi bisnis': 'Membangun solusi teknologi custom yang inovatif untuk mendukung efisiensi bisnis',
+    'Membangun Kemitraan Strategis': 'Membangun Kemitraan Strategis',
+    'Menjalin kerjasama dengan vendor dan mitra teknologi terkemuka untuk memberikan solusi terbaik': 'Menjalin kerjasama dengan vendor dan mitra teknologi terkemuka untuk memberikan solusi terbaik',
+
+    // Services Section
+    'Layanan Kami': 'Layanan Kami',
+    'Solusi teknologi komprehensif untuk transformasi digital bisnis Anda': 'Solusi teknologi komprehensif untuk transformasi digital bisnis Anda',
+    'Enterprise Resource Planning': 'Enterprise Resource Planning',
+    'Sistem ERP terintegrasi untuk optimasi bisnis dengan implementasi, pengembangan custom, dan dukungan teknis berkelanjutan.': 'Sistem ERP terintegrasi untuk optimasi bisnis dengan implementasi, pengembangan custom, dan dukungan teknis berkelanjutan.',
+    'Support & Pemeliharaan': 'Support & Pemeliharaan',
+    'Dukungan teknis 24/7, pemeliharaan sistem berkelanjutan, dan monitoring performa untuk memastikan operasional yang optimal.': 'Dukungan teknis 24/7, pemeliharaan sistem berkelanjutan, dan monitoring performa untuk memastikan operasional yang optimal.',
+    'Pengembangan Software & Aplikasi': 'Pengembangan Software & Aplikasi',
+    'Pengembangan software custom, aplikasi web, dan sistem informasi sesuai kebutuhan bisnis dengan teknologi terdepan.': 'Pengembangan software custom, aplikasi web, dan sistem informasi sesuai kebutuhan bisnis dengan teknologi terdepan.',
+    'Konsultasi IT & Solusi': 'Konsultasi IT & Solusi',
+    'Konsultasi transformasi digital, perencanaan infrastruktur IT, dan solusi teknologi terdepan untuk mendukung pertumbuhan bisnis.': 'Konsultasi transformasi digital, perencanaan infrastruktur IT, dan solusi teknologi terdepan untuk mendukung pertumbuhan bisnis.',
+    'Pengadaan Hardware & Supply': 'Pengadaan Hardware & Supply',
+    'Solusi lengkap pengadaan perangkat komputer, server, dan perangkat jaringan berkualitas tinggi dengan garansi resmi.': 'Solusi lengkap pengadaan perangkat komputer, server, dan perangkat jaringan berkualitas tinggi dengan garansi resmi.',
+
+    // Process Section
+    'Proses Kerja': 'Proses Kerja',
+    'Metodologi kerja yang sistematis dan terstruktur': 'Metodologi kerja yang sistematis dan terstruktur',
+    'Analisa Kebutuhan Bisnis': 'Analisa Kebutuhan Bisnis',
+    'Menganalisis kebutuhan dan tujuan bisnis untuk menentukan solusi teknologi yang tepat': 'Menganalisis kebutuhan dan tujuan bisnis untuk menentukan solusi teknologi yang tepat',
+    'Design Arsitektur Jaringan': 'Design Arsitektur Jaringan',
+    'Merancang arsitektur jaringan yang optimal sesuai dengan kebutuhan bisnis': 'Merancang arsitektur jaringan yang optimal sesuai dengan kebutuhan bisnis',
+    'Survey Lokasi Implementasi': 'Survey Lokasi Implementasi',
+    'Melakukan survey lokasi untuk memastikan implementasi yang tepat dan efisien': 'Melakukan survey lokasi untuk memastikan implementasi yang tepat dan efisien',
+    'Instalasi Konfigurasi Optimal': 'Instalasi Konfigurasi Optimal',
+    'Melakukan instalasi dan konfigurasi sistem dengan pengaturan yang optimal': 'Melakukan instalasi dan konfigurasi sistem dengan pengaturan yang optimal',
+    'Implementasi Sistem Teknologi': 'Implementasi Sistem Teknologi',
+    'Mengimplementasikan sistem teknologi sesuai dengan rancangan yang telah dibuat': 'Mengimplementasikan sistem teknologi sesuai dengan rancangan yang telah dibuat',
+    'Support Pemeliharaan Berkelanjutan': 'Support Pemeliharaan Berkelanjutan',
+    'Memberikan dukungan dan pemeliharaan berkelanjutan untuk memastikan sistem berjalan optimal': 'Memberikan dukungan dan pemeliharaan berkelanjutan untuk memastikan sistem berjalan optimal',
+
+    // Partners Section
+    'Mitra Kerjasama & Klien Kami': 'Mitra Kerjasama & Klien Kami',
+    'Network Solutions Partner': 'Mitra Solusi Jaringan',
+    'Enterprise Networking': 'Jaringan Enterprise',
+    'Data Center Solutions': 'Solusi Data Center',
+    'Cloud Infrastructure': 'Infrastruktur Cloud',
+    'Mitra Teknologi Terkemuka': 'Mitra Teknologi Terkemuka',
+    'Berkolaborasi dengan vendor teknologi terdepan untuk memberikan solusi terbaik kepada klien kami.': 'Berkolaborasi dengan vendor teknologi terdepan untuk memberikan solusi terbaik kepada klien kami.',
+    'Klien Kami': 'Klien Kami',
+
+    // Contact Section
+    'Kontak Kami': 'Kontak Kami',
+    'Hubungi kami untuk konsultasi dan solusi teknologi terbaik': 'Hubungi kami untuk konsultasi dan solusi teknologi terbaik',
+    'Alamat': 'Alamat',
+
+    // Footer
+    '&copy; 2025 PT Transformasi Digital Abadi. All rights reserved.': '&copy; 2025 PT Transformasi Digital Abadi. Semua hak dilindungi.'
+  },
+
+  en: {
+    // Navigation
+    'Beranda': 'Home',
+    'Tentang': 'About',
+    'Layanan': 'Services',
+    'Proses': 'Process',
+    'Mitra': 'Partners',
+    'Kontak': 'Contact',
+
+    // Hero Section
+    'YOUR DIGITAL TRANSFORMATION PARTNER': 'YOUR DIGITAL TRANSFORMATION PARTNER',
+    'Perusahaan teknologi informasi yang berkomitmen untuk mendorong transformasi digital di Indonesia. Berdiri dengan visi menjadi mitra terpercaya dalam solusi teknologi terdepan.': 'Information technology company committed to driving digital transformation in Indonesia. Established with a vision to become a trusted partner in leading technology solutions.',
+    'Tahun Berdiri': 'Established Year',
+    'Nomor SKT': 'SKT Number',
+    'Pelajari Lebih Lanjut': 'Learn More',
+    'Portfolio': 'Portfolio',
+    'Download Portfolio': 'Download Portfolio',
+
+    // Hero Visual Cards
+    'Digital Innovation': 'Digital Innovation',
+    'Network Solutions': 'Network Solutions',
+
+    // About Section
+    'Visi & Misi': 'Vision & Mission',
+    'VISI': 'VISION',
+    'Menjadi perusahaan teknologi terdepan yang mengakselerasi transformasi digital di Indonesia, memberikan solusi IT yang inovatif dan terpercaya untuk mendukung kesuksesan bisnis di era digital.': 'To become a leading technology company that accelerates digital transformation in Indonesia, providing innovative and trusted IT solutions to support business success in the digital era.',
+    'Memberikan Solusi IT Terpadu': 'Provide Integrated IT Solutions',
+    'Menyediakan layanan hardware dan software yang berkualitas tinggi dengan dukungan teknis profesional': 'Providing high-quality hardware and software services with professional technical support',
+    'Mendorong Transformasi Digital': 'Drive Digital Transformation',
+    'Mengimplementasikan teknologi ERP dan sistem informasi terdepan untuk produktivitas optimal': 'Implementing leading ERP technology and information systems for optimal productivity',
+    'Mengembangkan Software & Aplikasi': 'Develop Software & Applications',
+    'Membangun solusi teknologi custom yang inovatif untuk mendukung efisiensi bisnis': 'Building innovative custom technology solutions to support business efficiency',
+    'Membangun Kemitraan Strategis': 'Build Strategic Partnerships',
+    'Menjalin kerjasama dengan vendor dan mitra teknologi terkemuka untuk memberikan solusi terbaik': 'Establishing partnerships with leading technology vendors and partners to provide the best solutions',
+
+    // Services Section
+    'Layanan Kami': 'Our Services',
+    'Solusi teknologi komprehensif untuk transformasi digital bisnis Anda': 'Comprehensive technology solutions for your business digital transformation',
+    'Enterprise Resource Planning': 'Enterprise Resource Planning',
+    'Sistem ERP terintegrasi untuk optimasi bisnis dengan implementasi, pengembangan custom, dan dukungan teknis berkelanjutan.': 'Integrated ERP system for business optimization with implementation, custom development, and ongoing technical support.',
+    'Support & Pemeliharaan': 'Support & Maintenance',
+    'Dukungan teknis 24/7, pemeliharaan sistem berkelanjutan, dan monitoring performa untuk memastikan operasional yang optimal.': '24/7 technical support, ongoing system maintenance, and performance monitoring to ensure optimal operations.',
+    'Pengembangan Software & Aplikasi': 'Software & Application Development',
+    'Pengembangan software custom, aplikasi web, dan sistem informasi sesuai kebutuhan bisnis dengan teknologi terdepan.': 'Custom software development, web applications, and information systems according to business needs with leading technology.',
+    'Konsultasi IT & Solusi': 'IT Consultation & Solutions',
+    'Konsultasi transformasi digital, perencanaan infrastruktur IT, dan solusi teknologi terdepan untuk mendukung pertumbuhan bisnis.': 'Digital transformation consultation, IT infrastructure planning, and leading technology solutions to support business growth.',
+    'Pengadaan Hardware & Supply': 'Hardware Procurement & Supply',
+    'Solusi lengkap pengadaan perangkat komputer, server, dan perangkat jaringan berkualitas tinggi dengan garansi resmi.': 'Complete solution for procurement of computers, servers, and high-quality networking equipment with official warranty.',
+
+    // Process Section
+    'Proses Kerja': 'Work Process',
+    'Metodologi kerja yang sistematis dan terstruktur': 'Systematic and structured work methodology',
+    'Analisa Kebutuhan Bisnis': 'Business Needs Analysis',
+    'Menganalisis kebutuhan dan tujuan bisnis untuk menentukan solusi teknologi yang tepat': 'Analyzing business needs and objectives to determine the right technology solutions',
+    'Design Arsitektur Jaringan': 'Network Architecture Design',
+    'Merancang arsitektur jaringan yang optimal sesuai dengan kebutuhan bisnis': 'Designing optimal network architecture according to business needs',
+    'Survey Lokasi Implementasi': 'Implementation Location Survey',
+    'Melakukan survey lokasi untuk memastikan implementasi yang tepat dan efisien': 'Conducting location surveys to ensure proper and efficient implementation',
+    'Instalasi Konfigurasi Optimal': 'Optimal Installation Configuration',
+    'Melakukan instalasi dan konfigurasi sistem dengan pengaturan yang optimal': 'Performing system installation and configuration with optimal settings',
+    'Implementasi Sistem Teknologi': 'Technology System Implementation',
+    'Mengimplementasikan sistem teknologi sesuai dengan rancangan yang telah dibuat': 'Implementing technology systems according to the designed plan',
+    'Support Pemeliharaan Berkelanjutan': 'Ongoing Support & Maintenance',
+    'Memberikan dukungan dan pemeliharaan berkelanjutan untuk memastikan sistem berjalan optimal': 'Providing ongoing support and maintenance to ensure optimal system operation',
+
+    // Partners Section
+    'Mitra Kerjasama & Klien Kami': 'Our Partners & Clients',
+    'Network Solutions Partner': 'Network Solutions Partner',
+    'Enterprise Networking': 'Enterprise Networking',
+    'Data Center Solutions': 'Data Center Solutions',
+    'Cloud Infrastructure': 'Cloud Infrastructure',
+    'Mitra Teknologi Terkemuka': 'Leading Technology Partners',
+    'Berkolaborasi dengan vendor teknologi terdepan untuk memberikan solusi terbaik kepada klien kami.': 'Collaborating with leading technology vendors to provide the best solutions to our clients.',
+    'Klien Kami': 'Our Clients',
+
+    // Contact Section
+    'Kontak Kami': 'Contact Us',
+    'Hubungi kami untuk konsultasi dan solusi teknologi terbaik': 'Contact us for consultation and the best technology solutions',
+    'Alamat': 'Address',
+
+    // Footer
+    '&copy; 2025 PT Transformasi Digital Abadi. All rights reserved.': '&copy; 2025 PT Transformasi Digital Abadi. All rights reserved.'
+  }
+};
+
+// Current language
+let currentLanguage = 'id';
+
+// Wait for DOM to be fully loaded
+document.addEventListener('DOMContentLoaded', function () {
+
+  // Initialize all animations and interactions
+  initNavbar();
+  initScrollAnimations();
+  init3DEffects();
+  initSmoothScrolling();
+  initLoadingAnimations();
+  initLanguageSwitcher();
+
+});
+
+// Navbar functionality
+function initNavbar() {
+  const navbar = document.getElementById('mainNav');
+  const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
+
+  // Navbar background on scroll
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 50) {
+      navbar.style.background = 'rgba(4, 4, 16, 0.98)';
+      navbar.style.boxShadow = '0 2px 20px rgba(0, 0, 0, 0.3)';
+    } else {
+      navbar.style.background = 'rgba(4, 4, 16, 0.95)';
+      navbar.style.boxShadow = 'none';
+    }
+  });
+
+  // Active nav link highlighting
+  navLinks.forEach(link => {
+    link.addEventListener('click', function (e) {
+      navLinks.forEach(l => l.classList.remove('active'));
+      this.classList.add('active');
+    });
+  });
+
+  // Update active nav link on scroll
+  window.addEventListener('scroll', function () {
+    let current = '';
+    const sections = document.querySelectorAll('section[id]');
+
+    sections.forEach(section => {
+      const sectionTop = section.offsetTop;
+      const sectionHeight = section.clientHeight;
+      if (window.scrollY >= (sectionTop - 200)) {
+        current = section.getAttribute('id');
+      }
+    });
+
+    navLinks.forEach(link => {
+      link.classList.remove('active');
+      if (link.getAttribute('href') === `#${current}`) {
+        link.classList.add('active');
+      }
+    });
+  });
+}
+
+// Scroll animations
+function initScrollAnimations() {
+  const observerOptions = {
+    threshold: 0.1,
+    rootMargin: '0px 0px -50px 0px'
+  };
+
+  const observer = new IntersectionObserver(function (entries) {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('animate-in');
+      }
+    });
+  }, observerOptions);
+
+  // Observe elements for animation
+  const animateElements = document.querySelectorAll('.service-card, .mission-item, .process-step, .partner-card');
+  animateElements.forEach(el => {
+    observer.observe(el);
+  });
+}
+
+// 3D Effects
+function init3DEffects() {
+  // Parallax effect for hero section
+  window.addEventListener('scroll', function () {
+    const scrolled = window.pageYOffset;
+    const parallaxElements = document.querySelectorAll('.cube');
+
+    parallaxElements.forEach((element, index) => {
+      const speed = 0.5 + (index * 0.1);
+      element.style.transform = `translateY(${scrolled * speed}px) rotate(${scrolled * 0.1}deg)`;
+    });
+  });
+
+  // Mouse move effect for 3D cards
+  const cards = document.querySelectorAll('.service-card, .vision-card, .contact-card');
+  cards.forEach(card => {
+    card.addEventListener('mousemove', function (e) {
+      const rect = card.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+
+      const centerX = rect.width / 2;
+      const centerY = rect.height / 2;
+
+      const rotateX = (y - centerY) / 10;
+      const rotateY = (centerX - x) / 10;
+
+      card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateZ(10px)`;
+    });
+
+    card.addEventListener('mouseleave', function () {
+      card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) translateZ(0px)';
+    });
+  });
+}
+
+// Smooth scrolling for navigation links
+function initSmoothScrolling() {
+  const navLinks = document.querySelectorAll('a[href^="#"]');
+
+  navLinks.forEach(link => {
+    link.addEventListener('click', function (e) {
+      e.preventDefault();
+
+      const targetId = this.getAttribute('href');
+
+      // Skip if href is just "#"
+      if (targetId === '#') return;
+
+      const targetSection = document.querySelector(targetId);
+
+      if (targetSection) {
+        const offsetTop = targetSection.offsetTop - 80; // Account for fixed navbar
+
+        window.scrollTo({
+          top: offsetTop,
+          behavior: 'smooth'
+        });
+      }
+    });
+  });
+}
+
+// Loading animations
+function initLoadingAnimations() {
+  // Add loading class to elements
+  const loadingElements = document.querySelectorAll('.service-card, .mission-item, .process-step, .partner-card');
+  loadingElements.forEach(el => {
+    el.classList.add('loading');
+  });
+
+  // Trigger loading animation after a short delay
+  setTimeout(() => {
+    loadingElements.forEach((el, index) => {
+      setTimeout(() => {
+        el.classList.add('loaded');
+      }, index * 100);
+    });
+  }, 500);
+}
+
+// Counter animation for statistics
+function animateCounters() {
+  const counters = document.querySelectorAll('.stat-number');
+
+  counters.forEach(counter => {
+    const targetText = counter.getAttribute('data-target');
+    if (!targetText) return;
+
+    const target = parseInt(targetText);
+    if (isNaN(target)) return;
+
+    const originalText = counter.textContent;
+    const isSKT = originalText.includes('S-');
+
+    const increment = target / 100;
+    let current = 0;
+
+    const updateCounter = () => {
+      if (current < target) {
+        current += increment;
+        const displayValue = Math.ceil(current);
+        counter.textContent = isSKT ? `S-${displayValue}` : displayValue;
+        requestAnimationFrame(updateCounter);
+      } else {
+        counter.textContent = originalText;
+      }
+    };
+
+    updateCounter();
+  });
+}
+
+// Trigger counter animation when hero section is visible
+const heroObserver = new IntersectionObserver(function (entries) {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      animateCounters();
+      heroObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.5 });
+
+const heroSection = document.querySelector('#home');
+if (heroSection) {
+  heroObserver.observe(heroSection);
+}
+
+// Add CSS for animations
+const style = document.createElement('style');
+style.textContent = `
+    .animate-in {
+        animation: slideInUp 0.8s ease forwards;
+    }
+    
+    @keyframes slideInUp {
+        from {
+            opacity: 0;
+            transform: translateY(50px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    
+    .navbar-nav .nav-link.active {
+        color: var(--bamboo) !important;
+    }
+    
+    .navbar-nav .nav-link.active::after {
+        width: 100%;
+    }
+    
+    .service-card, .mission-item, .process-step, .partner-card {
+        transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .floating-card {
+        animation: float 6s ease-in-out infinite;
+    }
+    
+    @keyframes float {
+        0%, 100% {
+            transform: translateY(0px);
+        }
+        50% {
+            transform: translateY(-20px);
+        }
+    }
+`;
+
+document.head.appendChild(style);
+
+// Add hover effects for interactive elements
+document.addEventListener('DOMContentLoaded', function () {
+  // Add ripple effect to buttons
+  const buttons = document.querySelectorAll('.btn');
+  buttons.forEach(button => {
+    button.addEventListener('click', function (e) {
+      const ripple = document.createElement('span');
+      const rect = this.getBoundingClientRect();
+      const size = Math.max(rect.width, rect.height);
+      const x = e.clientX - rect.left - size / 2;
+      const y = e.clientY - rect.top - size / 2;
+
+      ripple.style.width = ripple.style.height = size + 'px';
+      ripple.style.left = x + 'px';
+      ripple.style.top = y + 'px';
+      ripple.classList.add('ripple');
+
+      this.appendChild(ripple);
+
+      setTimeout(() => {
+        ripple.remove();
+      }, 600);
+    });
+  });
+
+  // Add ripple CSS
+  const rippleStyle = document.createElement('style');
+  rippleStyle.textContent = `
+        .btn {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .ripple {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            transform: scale(0);
+            animation: ripple-animation 0.6s linear;
+            pointer-events: none;
+        }
+        
+        @keyframes ripple-animation {
+            to {
+                transform: scale(4);
+                opacity: 0;
+            }
+        }
+    `;
+  document.head.appendChild(rippleStyle);
+});
+
+// Language switcher functionality
+function initLanguageSwitcher() {
+  const languageLinks = document.querySelectorAll('[data-lang]');
+  const currentLangElement = document.querySelector('.current-lang');
+  const dropdownToggle = document.querySelector('#languageDropdown');
+  const languageMenu = document.querySelector('#languageMenu');
+
+  console.log('Language switcher initialized');
+  console.log('Language links found:', languageLinks.length);
+  console.log('Dropdown toggle found:', !!dropdownToggle);
+  console.log('Language menu found:', !!languageMenu);
+
+  // Manual dropdown toggle
+  if (dropdownToggle && languageMenu) {
+    dropdownToggle.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+
+      const isVisible = languageMenu.style.display === 'block';
+      languageMenu.style.display = isVisible ? 'none' : 'block';
+      console.log('Dropdown toggled:', !isVisible);
+    });
+
+    // Close dropdown when clicking outside
+    document.addEventListener('click', function (e) {
+      if (!dropdownToggle.contains(e.target) && !languageMenu.contains(e.target)) {
+        languageMenu.style.display = 'none';
+      }
+    });
+  }
+
+  languageLinks.forEach((link, index) => {
+    console.log(`Setting up link ${index}:`, link.textContent, link.getAttribute('data-lang'));
+
+    link.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+
+      const newLang = this.getAttribute('data-lang');
+      console.log('Language clicked:', newLang, 'Current:', currentLanguage);
+
+      if (newLang !== currentLanguage) {
+        currentLanguage = newLang;
+        updateLanguage(newLang);
+        if (currentLangElement) {
+          currentLangElement.textContent = newLang.toUpperCase();
+        }
+
+        // Save language preference
+        localStorage.setItem('preferredLanguage', newLang);
+        console.log('Language saved to localStorage:', newLang);
+      }
+
+      // Close dropdown after selection
+      if (languageMenu) {
+        languageMenu.style.display = 'none';
+      }
+    });
+  });
+
+  // Load saved language preference
+  const savedLang = localStorage.getItem('preferredLanguage');
+  console.log('Saved language from localStorage:', savedLang);
+
+  if (savedLang && savedLang !== currentLanguage) {
+    currentLanguage = savedLang;
+    updateLanguage(savedLang);
+    if (currentLangElement) {
+      currentLangElement.textContent = savedLang.toUpperCase();
+    }
+  }
+}
+
+// Update language function
+function updateLanguage(lang) {
+  const elements = document.querySelectorAll('[data-en][data-id]');
+
+  elements.forEach(element => {
+    const currentText = element.textContent.trim().replace(/\s+/g, ' ');
+    let translation = null;
+
+    // Try to find translation by current text (normalized)
+    if (translations[lang][currentText]) {
+      translation = translations[lang][currentText];
+    } else {
+      // Try to find translation by data attribute
+      const dataKey = element.getAttribute(`data-${lang}`);
+      if (dataKey && translations[lang][dataKey]) {
+        translation = translations[lang][dataKey];
+      } else {
+        // Try to find translation by matching partial text
+        for (const [key, value] of Object.entries(translations[lang])) {
+          if (currentText.includes(key) || key.includes(currentText)) {
+            translation = value;
+            break;
+          }
+        }
+      }
+    }
+
+    if (translation) {
+      element.textContent = translation;
+
+      // Re-trigger typing effect for hero title
+      if (element.classList.contains('typing-text')) {
+        element.style.animation = 'none';
+        element.offsetHeight; // Trigger reflow
+        element.style.animation = 'typing 1.5s steps(40, end)';
+      }
+    } else {
+      console.log('No translation found for:', currentText);
+    }
+  });
+
+  // Update page title
+  const title = document.querySelector('title');
+  if (title) {
+    if (lang === 'en') {
+      title.textContent = 'PT Transformasi Digital Abadi - Your Digital Transformation Partner';
+    } else {
+      title.textContent = 'PT Transformasi Digital Abadi - Mitra Transformasi Digital Anda';
+    }
+  }
+
+  // Update HTML lang attribute
+  document.documentElement.lang = lang;
+
+  // Debug log
+  console.log(`Language changed to: ${lang}`);
+  console.log(`Elements found: ${elements.length}`);
+}
+
+// Performance optimization: Throttle scroll events
+function throttle(func, limit) {
+  let inThrottle;
+  return function () {
+    const args = arguments;
+    const context = this;
+    if (!inThrottle) {
+      func.apply(context, args);
+      inThrottle = true;
+      setTimeout(() => inThrottle = false, limit);
+    }
+  }
+}
+
+// Apply throttling to scroll events
+window.addEventListener('scroll', throttle(function () {
+  // Scroll-based animations can be added here
+}, 16)); // ~60fps
+
+
+

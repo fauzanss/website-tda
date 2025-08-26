@@ -175,6 +175,9 @@ let currentLanguage = 'id';
 // Wait for DOM to be fully loaded
 document.addEventListener('DOMContentLoaded', function () {
 
+  // Ensure scroll position starts at top
+  window.scrollTo(0, 0);
+
   // Initialize all animations and interactions
   initNavbar();
   initScrollAnimations();
@@ -186,6 +189,16 @@ document.addEventListener('DOMContentLoaded', function () {
   initBouncingShapes();
   initVariedShapes();
 
+});
+
+// Ensure scroll position is at top when page loads
+window.addEventListener('load', function () {
+  // Force scroll to top
+  window.scrollTo(0, 0);
+
+  // Also ensure body scroll position is reset
+  document.body.scrollTop = 0;
+  document.documentElement.scrollTop = 0;
 });
 
 // Navbar functionality

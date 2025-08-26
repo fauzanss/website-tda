@@ -193,11 +193,9 @@ function initNavbar() {
   // Navbar background on scroll
   window.addEventListener('scroll', function () {
     if (window.scrollY > 50) {
-      navbar.style.background = 'rgba(4, 4, 16, 0.98)';
-      navbar.style.boxShadow = '0 2px 20px rgba(0, 0, 0, 0.3)';
+      navbar.classList.add('scrolled');
     } else {
-      navbar.style.background = 'rgba(4, 4, 16, 0.95)';
-      navbar.style.boxShadow = 'none';
+      navbar.classList.remove('scrolled');
     }
   });
 

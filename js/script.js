@@ -362,6 +362,12 @@ function animateCounters() {
     const originalText = counter.textContent;
     const isSKT = originalText.includes('S-');
 
+    // For mobile devices, show final value immediately
+    if (window.innerWidth < 800) {
+      counter.textContent = originalText;
+      return;
+    }
+
     const increment = target / 100;
     let current = 0;
 
@@ -394,6 +400,26 @@ const heroSection = document.querySelector('#home');
 if (heroSection) {
   heroObserver.observe(heroSection);
 }
+
+// Fallback: Ensure counters show correct values after page load
+document.addEventListener('DOMContentLoaded', function () {
+  setTimeout(() => {
+    const counters = document.querySelectorAll('.stat-number');
+    counters.forEach(counter => {
+      const originalText = counter.textContent;
+      if (originalText && !originalText.includes('0') && !originalText.includes('1')) {
+        // Counter already has correct value
+        return;
+      }
+
+      // Force correct value display
+      const targetText = counter.getAttribute('data-target');
+      if (targetText) {
+        counter.textContent = targetText;
+      }
+    });
+  }, 1000);
+});
 
 // Add CSS for animations
 const style = document.createElement('style');
@@ -652,6 +678,11 @@ function initAnimeJS() {
     return;
   }
 
+  // Check if screen width is below 800px - stop Anime.js animation
+  if (window.innerWidth < 800) {
+    return;
+  }
+
   // Random number generator function
   function random(min, max) {
     return Math.random() * (max - min) + min;
@@ -727,6 +758,23 @@ function initAnimeJS() {
   });
 
   console.log('Anime.js animations initialized');
+
+  // Handle window resize for Anime.js animations
+  let animeJSRunning = true;
+  window.addEventListener('resize', () => {
+    if (window.innerWidth < 800 && animeJSRunning) {
+      // Stop Anime.js animations on small screens
+      animeJSRunning = false;
+      const shapes = document.querySelectorAll('.shape');
+      shapes.forEach(shape => {
+        anime.remove(shape);
+      });
+    } else if (window.innerWidth >= 800 && !animeJSRunning) {
+      // Restart Anime.js animations on larger screens
+      animeJSRunning = true;
+      animateShapes();
+    }
+  });
 }
 
 // Bouncing Shapes Animation

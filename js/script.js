@@ -182,6 +182,9 @@ document.addEventListener('DOMContentLoaded', function () {
   initSmoothScrolling();
   initLoadingAnimations();
   initLanguageSwitcher();
+  initAnimeJS();
+  initBouncingShapes();
+  initVariedShapes();
 
 });
 
@@ -627,6 +630,442 @@ function throttle(func, limit) {
 window.addEventListener('scroll', throttle(function () {
   // Scroll-based animations can be added here
 }, 16)); // ~60fps
+
+// Anime.js Animation Functions
+function initAnimeJS() {
+  // Check if anime.js is loaded
+  if (typeof anime === 'undefined') {
+    console.warn('Anime.js not loaded');
+    return;
+  }
+
+  // Random number generator function
+  function random(min, max) {
+    return Math.random() * (max - min) + min;
+  }
+
+  // Animate shapes with random movements
+  function animateShapes() {
+    // Original animation as requested
+    anime({
+      targets: '.shape',
+      x: function () { return random(-100, 100); },
+      y: function () { return random(-100, 100); },
+      rotate: function () { return random(-180, 180); },
+      duration: function () { return random(500, 1000); },
+      composition: 'blend',
+      easing: 'easeInOutQuad',
+      direction: 'alternate',
+      loop: true,
+      delay: anime.stagger(200)
+    });
+  }
+
+  // Start shape animations
+  animateShapes();
+
+  // Alternative animation function (exactly as requested)
+  function animateShapesOriginal() {
+    anime('.shape', {
+      x: random(-100, 100),
+      y: random(-100, 100),
+      rotate: random(-180, 180),
+      duration: random(500, 1000),
+      composition: 'blend',
+    });
+  }
+
+  // You can call this function for the exact animation you requested
+  // animateShapesOriginal();
+
+  // Re-trigger animations periodically for variety
+  setInterval(() => {
+    anime({
+      targets: '.shape',
+      scale: function () { return random(0.8, 1.2); },
+      opacity: function () { return random(0.4, 0.8); },
+      duration: 2000,
+      easing: 'easeInOutQuad'
+    });
+  }, 5000);
+
+  // Add hover effects for shapes
+  const shapes = document.querySelectorAll('.shape');
+  shapes.forEach(shape => {
+    shape.addEventListener('mouseenter', function () {
+      anime({
+        targets: this,
+        scale: 1.2,
+        opacity: 1,
+        duration: 300,
+        easing: 'easeOutQuad'
+      });
+    });
+
+    shape.addEventListener('mouseleave', function () {
+      anime({
+        targets: this,
+        scale: 1,
+        opacity: 0.6,
+        duration: 300,
+        easing: 'easeOutQuad'
+      });
+    });
+  });
+
+  console.log('Anime.js animations initialized');
+}
+
+// Bouncing Shapes Animation
+function initBouncingShapes() {
+  // Check if anime.js is loaded
+  if (typeof anime === 'undefined') {
+    console.warn('Anime.js not loaded for bouncing shapes');
+    return;
+  }
+
+  const container = document.querySelector('.bouncing-shapes-container');
+  if (!container) {
+    console.warn('Bouncing shapes container not found');
+    return;
+  }
+
+  const shapes = document.querySelectorAll('.bouncing-shape');
+  const containerRect = container.getBoundingClientRect();
+
+  // Get container dimensions
+  const containerWidth = container.offsetWidth;
+  const containerHeight = container.offsetHeight;
+
+  // Store velocities and positions for each shape
+  const shapeData = [];
+
+  shapes.forEach((shape, index) => {
+    const size = parseInt(getComputedStyle(shape).width);
+    const maxX = containerWidth - size;
+    const maxY = containerHeight - size;
+
+    // Random initial position
+    const x = Math.random() * maxX;
+    const y = Math.random() * maxY;
+
+    // Random velocity
+    const vx = (Math.random() - 0.5) * 4 + 2; // 2-6 px/frame
+    const vy = (Math.random() - 0.5) * 4 + 2;
+
+    shapeData.push({
+      element: shape,
+      x: x,
+      y: y,
+      vx: vx,
+      vy: vy,
+      size: size,
+      maxX: maxX,
+      maxY: maxY
+    });
+
+    // Set initial position
+    shape.style.left = x + 'px';
+    shape.style.top = y + 'px';
+  });
+
+  // Animation loop
+  function animateBouncingShapes() {
+    shapeData.forEach((data, index) => {
+      // Update position
+      data.x += data.vx;
+      data.y += data.vy;
+
+      // Bounce off walls
+      if (data.x <= 0 || data.x >= data.maxX) {
+        data.vx = -data.vx;
+        data.x = Math.max(0, Math.min(data.maxX, data.x));
+
+        // Change size on bounce
+        const newSize = Math.random() * 20 + 15; // 15-35px
+        data.element.style.width = newSize + 'px';
+        data.element.style.height = newSize + 'px';
+
+        // Add bounce effect
+        anime({
+          targets: data.element,
+          scale: [1, 1.2, 1],
+          duration: 300,
+          easing: 'easeOutElastic(1, 0.5)'
+        });
+      }
+
+      if (data.y <= 0 || data.y >= data.maxY) {
+        data.vy = -data.vy;
+        data.y = Math.max(0, Math.min(data.maxY, data.y));
+
+        // Change size on bounce
+        const newSize = Math.random() * 20 + 15; // 15-35px
+        data.element.style.width = newSize + 'px';
+        data.element.style.height = newSize + 'px';
+
+        // Add bounce effect
+        anime({
+          targets: data.element,
+          scale: [1, 1.2, 1],
+          duration: 300,
+          easing: 'easeOutElastic(1, 0.5)'
+        });
+      }
+
+      // Apply position
+      data.element.style.left = data.x + 'px';
+      data.element.style.top = data.y + 'px';
+
+      // Add rotation
+      data.element.style.transform = `rotate(${data.x * 0.5}deg)`;
+    });
+
+    requestAnimationFrame(animateBouncingShapes);
+  }
+
+  // Start animation
+  animateBouncingShapes();
+
+  // Add collision detection between shapes
+  function checkCollisions() {
+    for (let i = 0; i < shapeData.length; i++) {
+      for (let j = i + 1; j < shapeData.length; j++) {
+        const shape1 = shapeData[i];
+        const shape2 = shapeData[j];
+
+        const dx = shape1.x - shape2.x;
+        const dy = shape1.y - shape2.y;
+        const distance = Math.sqrt(dx * dx + dy * dy);
+        const minDistance = (shape1.size + shape2.size) / 2;
+
+        if (distance < minDistance) {
+          // Collision detected - reverse velocities
+          const angle = Math.atan2(dy, dx);
+          const speed1 = Math.sqrt(shape1.vx * shape1.vx + shape1.vy * shape1.vy);
+          const speed2 = Math.sqrt(shape2.vx * shape2.vx + shape2.vy * shape2.vy);
+
+          shape1.vx = Math.cos(angle) * speed2;
+          shape1.vy = Math.sin(angle) * speed2;
+          shape2.vx = -Math.cos(angle) * speed1;
+          shape2.vy = -Math.sin(angle) * speed1;
+
+          // Add collision effect
+          anime({
+            targets: [shape1.element, shape2.element],
+            scale: [1, 1.3, 1],
+            duration: 200,
+            easing: 'easeOutQuad'
+          });
+        }
+      }
+    }
+  }
+
+  // Check collisions every frame
+  setInterval(checkCollisions, 16); // ~60fps
+
+  console.log('Bouncing shapes animation initialized');
+}
+
+// Varied Shapes Animation
+function initVariedShapes() {
+  // Check if anime.js is loaded
+  if (typeof anime === 'undefined') {
+    console.warn('Anime.js not loaded for varied shapes');
+    return;
+  }
+
+  const container = document.querySelector('.shapes-background-section');
+  if (!container) {
+    console.warn('Varied shapes container not found');
+    return;
+  }
+
+  const shapes = document.querySelectorAll('.varied-shape');
+  const containerWidth = container.offsetWidth;
+  const containerHeight = container.offsetHeight;
+
+  // Store data for each shape
+  const shapeData = [];
+
+  shapes.forEach((shape, index) => {
+    // Get shape dimensions based on type
+    let size = 0;
+    if (shape.classList.contains('shape-triangle-1')) {
+      size = 40; // Triangle width
+    } else if (shape.classList.contains('shape-triangle-2')) {
+      size = 30; // Triangle width
+    } else if (shape.classList.contains('shape-triangle-3')) {
+      size = 24; // Triangle width
+    } else if (shape.classList.contains('shape-diamond-1') || shape.classList.contains('shape-diamond-2')) {
+      size = parseInt(getComputedStyle(shape).width) * 1.4; // Diamond needs more space due to rotation
+    } else {
+      size = parseInt(getComputedStyle(shape).width);
+    }
+
+    const maxX = containerWidth - size;
+    const maxY = containerHeight - size;
+
+    // Random initial position
+    const x = Math.random() * maxX;
+    const y = Math.random() * maxY;
+
+    // Random velocity (slower for varied shapes)
+    const vx = (Math.random() - 0.5) * 3 + 1.5; // 1.5-4.5 px/frame
+    const vy = (Math.random() - 0.5) * 3 + 1.5;
+
+    shapeData.push({
+      element: shape,
+      x: x,
+      y: y,
+      vx: vx,
+      vy: vy,
+      size: size,
+      maxX: maxX,
+      maxY: maxY,
+      rotation: 0,
+      rotationSpeed: (Math.random() - 0.5) * 4 // Random rotation speed
+    });
+
+    // Set initial position
+    shape.style.left = x + 'px';
+    shape.style.top = y + 'px';
+  });
+
+  // Animation loop
+  function animateVariedShapes() {
+    shapeData.forEach((data, index) => {
+      // Update position
+      data.x += data.vx;
+      data.y += data.vy;
+
+      // Bounce off walls
+      if (data.x <= 0 || data.x >= data.maxX) {
+        data.vx = -data.vx;
+        data.x = Math.max(0, Math.min(data.maxX, data.x));
+
+        // Add bounce effect
+        anime({
+          targets: data.element,
+          scale: [1, 1.3, 1],
+          duration: 400,
+          easing: 'easeOutElastic(1, 0.5)'
+        });
+      }
+
+      if (data.y <= 0 || data.y >= data.maxY) {
+        data.vy = -data.vy;
+        data.y = Math.max(0, Math.min(data.maxY, data.y));
+
+        // Add bounce effect
+        anime({
+          targets: data.element,
+          scale: [1, 1.3, 1],
+          duration: 400,
+          easing: 'easeOutElastic(1, 0.5)'
+        });
+      }
+
+      // Update rotation
+      data.rotation += data.rotationSpeed;
+
+      // Apply position and rotation
+      data.element.style.left = data.x + 'px';
+      data.element.style.top = data.y + 'px';
+      data.element.style.transform = `rotate(${data.rotation}deg)`;
+    });
+
+    requestAnimationFrame(animateVariedShapes);
+  }
+
+  // Start animation
+  animateVariedShapes();
+
+  // Add collision detection
+  function checkVariedCollisions() {
+    for (let i = 0; i < shapeData.length; i++) {
+      for (let j = i + 1; j < shapeData.length; j++) {
+        const shape1 = shapeData[i];
+        const shape2 = shapeData[j];
+
+        const dx = shape1.x - shape2.x;
+        const dy = shape1.y - shape2.y;
+        const distance = Math.sqrt(dx * dx + dy * dy);
+        const minDistance = (shape1.size + shape2.size) / 2;
+
+        if (distance < minDistance) {
+          // Collision detected - reverse velocities
+          const angle = Math.atan2(dy, dx);
+          const speed1 = Math.sqrt(shape1.vx * shape1.vx + shape1.vy * shape1.vy);
+          const speed2 = Math.sqrt(shape2.vx * shape2.vx + shape2.vy * shape2.vy);
+
+          shape1.vx = Math.cos(angle) * speed2;
+          shape1.vy = Math.sin(angle) * speed2;
+          shape2.vx = -Math.cos(angle) * speed1;
+          shape2.vy = -Math.sin(angle) * speed1;
+
+          // Add collision effect with color change
+          anime({
+            targets: [shape1.element, shape2.element],
+            scale: [1, 1.4, 1],
+            duration: 300,
+            easing: 'easeOutQuad'
+          });
+
+          // Change colors temporarily
+          const originalColors = [];
+          [shape1.element, shape2.element].forEach(el => {
+            const computedStyle = getComputedStyle(el);
+            if (el.classList.contains('shape-square-1') || el.classList.contains('shape-square-2') || el.classList.contains('shape-square-3')) {
+              originalColors.push(computedStyle.background);
+              el.style.background = 'linear-gradient(45deg, #ff6b35, #f7931e)';
+            } else if (el.classList.contains('shape-square-outline-1') || el.classList.contains('shape-square-outline-2') || el.classList.contains('shape-square-outline-3')) {
+              originalColors.push(computedStyle.borderColor);
+              el.style.borderColor = '#ff6b35';
+            } else if (el.classList.contains('shape-circle-outline-1') || el.classList.contains('shape-circle-outline-2') || el.classList.contains('shape-circle-outline-3') || el.classList.contains('shape-circle-outline-4')) {
+              originalColors.push(computedStyle.borderColor);
+              el.style.borderColor = '#ff6b35';
+            } else if (el.classList.contains('shape-triangle-1') || el.classList.contains('shape-triangle-2') || el.classList.contains('shape-triangle-3')) {
+              originalColors.push(computedStyle.borderBottomColor);
+              el.style.borderBottomColor = '#ff6b35';
+            } else if (el.classList.contains('shape-diamond-1')) {
+              originalColors.push(computedStyle.background);
+              el.style.background = 'linear-gradient(45deg, #ff6b35, #f7931e)';
+            } else if (el.classList.contains('shape-diamond-2')) {
+              originalColors.push(computedStyle.borderColor);
+              el.style.borderColor = '#ff6b35';
+            }
+          });
+
+          // Restore original colors after animation
+          setTimeout(() => {
+            [shape1.element, shape2.element].forEach((el, idx) => {
+              if (el.classList.contains('shape-square-1') || el.classList.contains('shape-square-2') || el.classList.contains('shape-square-3')) {
+                el.style.background = originalColors[idx];
+              } else if (el.classList.contains('shape-square-outline-1') || el.classList.contains('shape-square-outline-2') || el.classList.contains('shape-square-outline-3')) {
+                el.style.borderColor = originalColors[idx];
+              } else if (el.classList.contains('shape-circle-outline-1') || el.classList.contains('shape-circle-outline-2') || el.classList.contains('shape-circle-outline-3') || el.classList.contains('shape-circle-outline-4')) {
+                el.style.borderColor = originalColors[idx];
+              } else if (el.classList.contains('shape-triangle-1') || el.classList.contains('shape-triangle-2') || el.classList.contains('shape-triangle-3')) {
+                el.style.borderBottomColor = originalColors[idx];
+              } else if (el.classList.contains('shape-diamond-1')) {
+                el.style.background = originalColors[idx];
+              } else if (el.classList.contains('shape-diamond-2')) {
+                el.style.borderColor = originalColors[idx];
+              }
+            });
+          }, 300);
+        }
+      }
+    }
+  }
+
+  // Check collisions every frame
+  setInterval(checkVariedCollisions, 16); // ~60fps
+
+  console.log('Varied shapes animation initialized');
+}
 
 
 

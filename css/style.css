@@ -394,6 +394,219 @@ body {
   position: relative;
   z-index: 10;
   backdrop-filter: blur(2px);
+  overflow: hidden;
+}
+
+/* Bouncing Shapes Container */
+.bouncing-shapes-container {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  border: 2px solid rgba(220, 107, 4, 0.3);
+  border-radius: 15px;
+  background: rgba(4, 4, 16, 0.1);
+  backdrop-filter: blur(10px);
+  overflow: hidden;
+  margin-top: 2rem;
+}
+
+/* Varied Shapes Background for entire section */
+.shapes-background-section {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Varied Shapes Background */
+.shapes-background {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+  margin-top: 2rem;
+  border-radius: 15px;
+  background: rgba(4, 4, 16, 0.05);
+  backdrop-filter: blur(5px);
+}
+
+.varied-shape {
+  position: absolute;
+  transition: all 0.1s ease;
+}
+
+/* Square shapes */
+.shape-square-1 {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(45deg, var(--bamboo), var(--copper));
+  box-shadow: 0 0 15px rgba(220, 107, 4, 0.5);
+}
+
+.shape-square-2 {
+  width: 30px;
+  height: 30px;
+  background: linear-gradient(45deg, var(--east-bay), var(--fiord));
+  box-shadow: 0 0 15px rgba(76, 78, 123, 0.5);
+}
+
+/* Square outline shapes */
+.shape-square-outline-1 {
+  width: 35px;
+  height: 35px;
+  border: 3px solid var(--bamboo);
+  background: transparent;
+  box-shadow: 0 0 15px rgba(220, 107, 4, 0.3);
+}
+
+.shape-square-outline-2 {
+  width: 25px;
+  height: 25px;
+  border: 2px solid var(--copper);
+  background: transparent;
+  box-shadow: 0 0 15px rgba(188, 116, 60, 0.3);
+}
+
+/* Circle outline shapes */
+.shape-circle-outline-1 {
+  width: 45px;
+  height: 45px;
+  border: 3px solid var(--east-bay);
+  border-radius: 50%;
+  background: transparent;
+  box-shadow: 0 0 15px rgba(76, 78, 123, 0.3);
+}
+
+.shape-circle-outline-2 {
+  width: 35px;
+  height: 35px;
+  border: 2px solid var(--fiord);
+  border-radius: 50%;
+  background: transparent;
+  box-shadow: 0 0 15px rgba(60, 60, 100, 0.3);
+}
+
+.shape-circle-outline-3 {
+  width: 50px;
+  height: 50px;
+  border: 4px solid var(--bamboo);
+  border-radius: 50%;
+  background: transparent;
+  box-shadow: 0 0 15px rgba(220, 107, 4, 0.3);
+}
+
+/* Triangle shapes */
+.shape-triangle-1 {
+  width: 0;
+  height: 0;
+  border-left: 20px solid transparent;
+  border-right: 20px solid transparent;
+  border-bottom: 35px solid var(--bamboo);
+  box-shadow: 0 0 15px rgba(220, 107, 4, 0.5);
+}
+
+.shape-triangle-2 {
+  width: 0;
+  height: 0;
+  border-left: 15px solid transparent;
+  border-right: 15px solid transparent;
+  border-bottom: 25px solid var(--copper);
+  box-shadow: 0 0 15px rgba(188, 116, 60, 0.5);
+}
+
+.shape-triangle-3 {
+  width: 0;
+  height: 0;
+  border-left: 12px solid transparent;
+  border-right: 12px solid transparent;
+  border-bottom: 20px solid var(--east-bay);
+  box-shadow: 0 0 15px rgba(76, 78, 123, 0.5);
+}
+
+/* Additional square shapes */
+.shape-square-3 {
+  width: 35px;
+  height: 35px;
+  background: linear-gradient(45deg, var(--port-gore), var(--ebony-clay));
+  box-shadow: 0 0 15px rgba(35, 37, 87, 0.5);
+}
+
+.shape-square-outline-3 {
+  width: 30px;
+  height: 30px;
+  border: 2px solid var(--fiord);
+  background: transparent;
+  box-shadow: 0 0 15px rgba(60, 60, 100, 0.3);
+}
+
+/* Additional circle outline shapes */
+.shape-circle-outline-4 {
+  width: 40px;
+  height: 40px;
+  border: 3px solid var(--copper);
+  border-radius: 50%;
+  background: transparent;
+  box-shadow: 0 0 15px rgba(188, 116, 60, 0.3);
+}
+
+/* Diamond shapes */
+.shape-diamond-1 {
+  width: 30px;
+  height: 30px;
+  background: linear-gradient(45deg, var(--bamboo), var(--copper));
+  transform: rotate(45deg);
+  box-shadow: 0 0 15px rgba(220, 107, 4, 0.5);
+}
+
+.shape-diamond-2 {
+  width: 25px;
+  height: 25px;
+  border: 2px solid var(--east-bay);
+  background: transparent;
+  transform: rotate(45deg);
+  box-shadow: 0 0 15px rgba(76, 78, 123, 0.3);
+}
+
+.bouncing-shape {
+  position: absolute;
+  border-radius: 50%;
+  background: linear-gradient(45deg, var(--bamboo), var(--copper));
+  box-shadow: 0 0 15px rgba(220, 107, 4, 0.5);
+  transition: all 0.1s ease;
+}
+
+.shape-bounce-1 {
+  width: 30px;
+  height: 30px;
+  background: linear-gradient(45deg, var(--bamboo), var(--copper));
+}
+
+.shape-bounce-2 {
+  width: 25px;
+  height: 25px;
+  background: linear-gradient(45deg, var(--east-bay), var(--fiord));
+}
+
+.shape-bounce-3 {
+  width: 35px;
+  height: 35px;
+  background: linear-gradient(45deg, var(--copper), var(--bamboo));
+}
+
+.shape-bounce-4 {
+  width: 20px;
+  height: 20px;
+  background: linear-gradient(45deg, var(--port-gore), var(--ebony-clay));
+}
+
+.shape-bounce-5 {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(45deg, var(--pickled-bluewood), var(--east-bay));
 }
 
 .vision-card {
@@ -404,6 +617,8 @@ body {
   backdrop-filter: blur(10px);
   transform: perspective(1000px) rotateX(5deg);
   transition: all 0.3s ease;
+  position: relative;
+  z-index: 2;
 }
 
 .vision-card:hover {
@@ -415,6 +630,8 @@ body {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 1.5rem;
+  position: relative;
+  z-index: 2;
 }
 
 .mission-item {
@@ -957,6 +1174,72 @@ body {
   z-index: -1;
   pointer-events: none;
   overflow: hidden;
+}
+
+/* Animated Shapes */
+.animated-shapes {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.shape {
+  position: absolute;
+  opacity: 0.6;
+  border-radius: 50%;
+  background: linear-gradient(45deg, var(--bamboo), var(--copper));
+  box-shadow: 0 0 20px rgba(220, 107, 4, 0.3);
+  transition: all 0.3s ease;
+}
+
+.shape-1 {
+  width: 60px;
+  height: 60px;
+  top: 20%;
+  left: 10%;
+}
+
+.shape-2 {
+  width: 40px;
+  height: 40px;
+  top: 60%;
+  left: 80%;
+  background: linear-gradient(45deg, var(--east-bay), var(--fiord));
+}
+
+.shape-3 {
+  width: 80px;
+  height: 80px;
+  top: 30%;
+  left: 70%;
+  background: linear-gradient(45deg, var(--copper), var(--bamboo));
+}
+
+.shape-4 {
+  width: 50px;
+  height: 50px;
+  top: 80%;
+  left: 20%;
+  background: linear-gradient(45deg, var(--port-gore), var(--ebony-clay));
+}
+
+.shape-5 {
+  width: 70px;
+  height: 70px;
+  top: 10%;
+  left: 50%;
+  background: linear-gradient(45deg, var(--pickled-bluewood), var(--east-bay));
+}
+
+.shape-6 {
+  width: 45px;
+  height: 45px;
+  top: 70%;
+  left: 60%;
+  background: linear-gradient(45deg, var(--bamboo), var(--copper));
 }
 
 /* Signal Waves */

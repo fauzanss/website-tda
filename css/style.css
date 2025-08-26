@@ -436,20 +436,23 @@ body {
 
 .varied-shape {
   position: absolute;
-  transition: all 0.1s ease;
+  transition: all 0.3s ease;
+  transform-origin: center center;
+  z-index: 2;
+  /* Ensure shapes are visible */
 }
 
 /* Square shapes */
 .shape-square-1 {
-  width: 40px;
-  height: 40px;
+  width: 60px;
+  height: 60px;
   background: linear-gradient(45deg, var(--bamboo), var(--copper));
   box-shadow: 0 0 15px rgba(220, 107, 4, 0.5);
 }
 
 .shape-square-2 {
-  width: 30px;
-  height: 30px;
+  width: 50px;
+  height: 50px;
   background: linear-gradient(45deg, var(--east-bay), var(--fiord));
   box-shadow: 0 0 15px rgba(76, 78, 123, 0.5);
 }

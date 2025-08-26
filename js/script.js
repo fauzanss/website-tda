@@ -870,6 +870,8 @@ function initBouncingShapes() {
 
 // Varied Shapes Animation
 function initVariedShapes() {
+  console.log('Initializing varied shapes animation...');
+
   // Check if anime.js is loaded
   if (typeof anime === 'undefined') {
     console.warn('Anime.js not loaded for varied shapes');
@@ -882,9 +884,14 @@ function initVariedShapes() {
     return;
   }
 
+  console.log('Container found:', container);
+
   const shapes = document.querySelectorAll('.varied-shape');
+  console.log('Shapes found:', shapes.length);
+
   const containerWidth = container.offsetWidth;
   const containerHeight = container.offsetHeight;
+  console.log('Container dimensions:', containerWidth, 'x', containerHeight);
 
   // Store data for each shape
   const shapeData = [];
@@ -911,9 +918,9 @@ function initVariedShapes() {
     const x = Math.random() * maxX;
     const y = Math.random() * maxY;
 
-    // Random velocity (slower for varied shapes)
-    const vx = (Math.random() - 0.5) * 3 + 1.5; // 1.5-4.5 px/frame
-    const vy = (Math.random() - 0.5) * 3 + 1.5;
+    // Random velocity (much slower for varied shapes)
+    const vx = (Math.random() - 0.5) * 1.5 + 0.5; // 0.5-2 px/frame
+    const vy = (Math.random() - 0.5) * 1.5 + 0.5; // 0.5-2 px/frame
 
     shapeData.push({
       element: shape,
@@ -922,10 +929,17 @@ function initVariedShapes() {
       vx: vx,
       vy: vy,
       size: size,
+      originalSize: size, // Store original size
       maxX: maxX,
       maxY: maxY,
       rotation: 0,
-      rotationSpeed: (Math.random() - 0.5) * 4 // Random rotation speed
+      rotationSpeed: (Math.random() - 0.5) * 1.5, // Slower random rotation speed
+      scale: 1, // Current scale factor
+      maxScale: 2, // Maximum scale factor
+      growthFactor: 1.2, // Growth factor per collision
+      shrinkFactor: 1.2, // Shrink factor
+      collisionCount: 0, // Track collision count
+      lastCollisionTime: 0 // Track last collision time
     });
 
     // Set initial position
@@ -944,43 +958,38 @@ function initVariedShapes() {
       if (data.x <= 0 || data.x >= data.maxX) {
         data.vx = -data.vx;
         data.x = Math.max(0, Math.min(data.maxX, data.x));
-
-        // Add bounce effect
-        anime({
-          targets: data.element,
-          scale: [1, 1.3, 1],
-          duration: 400,
-          easing: 'easeOutElastic(1, 0.5)'
-        });
+        console.log('Shape', index, 'bounced off wall X');
       }
 
       if (data.y <= 0 || data.y >= data.maxY) {
         data.vy = -data.vy;
         data.y = Math.max(0, Math.min(data.maxY, data.y));
-
-        // Add bounce effect
-        anime({
-          targets: data.element,
-          scale: [1, 1.3, 1],
-          duration: 400,
-          easing: 'easeOutElastic(1, 0.5)'
-        });
+        console.log('Shape', index, 'bounced off wall Y');
       }
 
       // Update rotation
       data.rotation += data.rotationSpeed;
 
-      // Apply position and rotation
+      // Apply position, rotation, and scale
       data.element.style.left = data.x + 'px';
       data.element.style.top = data.y + 'px';
-      data.element.style.transform = `rotate(${data.rotation}deg)`;
+      data.element.style.transform = `rotate(${data.rotation}deg) scale(${data.scale})`;
     });
 
     requestAnimationFrame(animateVariedShapes);
   }
 
   // Start animation
+  console.log('Starting animation loop...');
   animateVariedShapes();
+
+  // Test animation - simple movement
+  setTimeout(() => {
+    console.log('Testing shape movement...');
+    shapeData.forEach((data, index) => {
+      console.log(`Shape ${index}: x=${data.x}, y=${data.y}, vx=${data.vx}, vy=${data.vy}`);
+    });
+  }, 1000);
 
   // Add collision detection
   function checkVariedCollisions() {
@@ -995,67 +1004,42 @@ function initVariedShapes() {
         const minDistance = (shape1.size + shape2.size) / 2;
 
         if (distance < minDistance) {
-          // Collision detected - reverse velocities
-          const angle = Math.atan2(dy, dx);
-          const speed1 = Math.sqrt(shape1.vx * shape1.vx + shape1.vy * shape1.vy);
-          const speed2 = Math.sqrt(shape2.vx * shape2.vx + shape2.vy * shape2.vy);
+          const currentTime = Date.now();
 
-          shape1.vx = Math.cos(angle) * speed2;
-          shape1.vy = Math.sin(angle) * speed2;
-          shape2.vx = -Math.cos(angle) * speed1;
-          shape2.vy = -Math.sin(angle) * speed1;
+          // Check if enough time has passed since last collision (prevent multiple collisions)
+          if (currentTime - shape1.lastCollisionTime > 500 && currentTime - shape2.lastCollisionTime > 500) {
+            // Collision detected - reverse velocities
+            const angle = Math.atan2(dy, dx);
+            const speed1 = Math.sqrt(shape1.vx * shape1.vx + shape1.vy * shape1.vy);
+            const speed2 = Math.sqrt(shape2.vx * shape2.vx + shape2.vy * shape2.vy);
 
-          // Add collision effect with color change
-          anime({
-            targets: [shape1.element, shape2.element],
-            scale: [1, 1.4, 1],
-            duration: 300,
-            easing: 'easeOutQuad'
-          });
+            shape1.vx = Math.cos(angle) * speed2;
+            shape1.vy = Math.sin(angle) * speed2;
+            shape2.vx = -Math.cos(angle) * speed1;
+            shape2.vy = -Math.sin(angle) * speed1;
 
-          // Change colors temporarily
-          const originalColors = [];
-          [shape1.element, shape2.element].forEach(el => {
-            const computedStyle = getComputedStyle(el);
-            if (el.classList.contains('shape-square-1') || el.classList.contains('shape-square-2') || el.classList.contains('shape-square-3')) {
-              originalColors.push(computedStyle.background);
-              el.style.background = 'linear-gradient(45deg, #ff6b35, #f7931e)';
-            } else if (el.classList.contains('shape-square-outline-1') || el.classList.contains('shape-square-outline-2') || el.classList.contains('shape-square-outline-3')) {
-              originalColors.push(computedStyle.borderColor);
-              el.style.borderColor = '#ff6b35';
-            } else if (el.classList.contains('shape-circle-outline-1') || el.classList.contains('shape-circle-outline-2') || el.classList.contains('shape-circle-outline-3') || el.classList.contains('shape-circle-outline-4')) {
-              originalColors.push(computedStyle.borderColor);
-              el.style.borderColor = '#ff6b35';
-            } else if (el.classList.contains('shape-triangle-1') || el.classList.contains('shape-triangle-2') || el.classList.contains('shape-triangle-3')) {
-              originalColors.push(computedStyle.borderBottomColor);
-              el.style.borderBottomColor = '#ff6b35';
-            } else if (el.classList.contains('shape-diamond-1')) {
-              originalColors.push(computedStyle.background);
-              el.style.background = 'linear-gradient(45deg, #ff6b35, #f7931e)';
-            } else if (el.classList.contains('shape-diamond-2')) {
-              originalColors.push(computedStyle.borderColor);
-              el.style.borderColor = '#ff6b35';
+            // Update collision timestamps
+            shape1.lastCollisionTime = currentTime;
+            shape2.lastCollisionTime = currentTime;
+
+            // Handle growth for shape1
+            if (shape1.scale < shape1.maxScale) {
+              shape1.scale = Math.min(shape1.maxScale, shape1.scale * shape1.growthFactor);
+              shape1.collisionCount++;
             }
-          });
 
-          // Restore original colors after animation
-          setTimeout(() => {
-            [shape1.element, shape2.element].forEach((el, idx) => {
-              if (el.classList.contains('shape-square-1') || el.classList.contains('shape-square-2') || el.classList.contains('shape-square-3')) {
-                el.style.background = originalColors[idx];
-              } else if (el.classList.contains('shape-square-outline-1') || el.classList.contains('shape-square-outline-2') || el.classList.contains('shape-square-outline-3')) {
-                el.style.borderColor = originalColors[idx];
-              } else if (el.classList.contains('shape-circle-outline-1') || el.classList.contains('shape-circle-outline-2') || el.classList.contains('shape-circle-outline-3') || el.classList.contains('shape-circle-outline-4')) {
-                el.style.borderColor = originalColors[idx];
-              } else if (el.classList.contains('shape-triangle-1') || el.classList.contains('shape-triangle-2') || el.classList.contains('shape-triangle-3')) {
-                el.style.borderBottomColor = originalColors[idx];
-              } else if (el.classList.contains('shape-diamond-1')) {
-                el.style.background = originalColors[idx];
-              } else if (el.classList.contains('shape-diamond-2')) {
-                el.style.borderColor = originalColors[idx];
-              }
-            });
-          }, 300);
+            // Handle growth for shape2
+            if (shape2.scale < shape2.maxScale) {
+              shape2.scale = Math.min(shape2.maxScale, shape2.scale * shape2.growthFactor);
+              shape2.collisionCount++;
+            }
+
+            // Apply scale changes
+            shape1.element.style.transform = `rotate(${shape1.rotation}deg) scale(${shape1.scale})`;
+            shape2.element.style.transform = `rotate(${shape2.rotation}deg) scale(${shape2.scale})`;
+
+            console.log('Collision detected! Shape1 scale:', shape1.scale, 'Shape2 scale:', shape2.scale);
+          }
         }
       }
     }
@@ -1064,7 +1048,23 @@ function initVariedShapes() {
   // Check collisions every frame
   setInterval(checkVariedCollisions, 16); // ~60fps
 
-  console.log('Varied shapes animation initialized');
+  // Auto-shrink system for shapes that reached max scale
+  setInterval(() => {
+    shapeData.forEach((data) => {
+      if (data.scale >= data.maxScale && data.collisionCount > 0) {
+        // Start shrinking process
+        data.scale = Math.max(1, data.scale / data.shrinkFactor);
+        data.collisionCount = Math.max(0, data.collisionCount - 1);
+
+        // Apply scale change
+        data.element.style.transform = `rotate(${data.rotation}deg) scale(${data.scale})`;
+
+        console.log('Shape shrinking to scale:', data.scale);
+      }
+    });
+  }, 2000); // Check every 2 seconds
+
+  console.log('Varied shapes animation initialized with', shapeData.length, 'shapes');
 }
 
 

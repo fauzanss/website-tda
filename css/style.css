@@ -422,6 +422,13 @@ body {
   z-index: 1;
 }
 
+/* Hide shapes animation on mobile devices (below 800px) */
+@media (max-width: 800px) {
+  .shapes-background-section {
+    display: none;
+  }
+}
+
 /* Varied Shapes Background */
 .shapes-background {
   position: relative;

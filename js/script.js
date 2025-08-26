@@ -870,28 +870,25 @@ function initBouncingShapes() {
 
 // Varied Shapes Animation
 function initVariedShapes() {
-  console.log('Initializing varied shapes animation...');
-
   // Check if anime.js is loaded
   if (typeof anime === 'undefined') {
-    console.warn('Anime.js not loaded for varied shapes');
     return;
   }
 
   const container = document.querySelector('.shapes-background-section');
   if (!container) {
-    console.warn('Varied shapes container not found');
     return;
   }
 
-  console.log('Container found:', container);
+  // Check if screen width is below 800px
+  if (window.innerWidth < 800) {
+    return;
+  }
 
   const shapes = document.querySelectorAll('.varied-shape');
-  console.log('Shapes found:', shapes.length);
 
   const containerWidth = container.offsetWidth;
   const containerHeight = container.offsetHeight;
-  console.log('Container dimensions:', containerWidth, 'x', containerHeight);
 
   // Store data for each shape
   const shapeData = [];
@@ -958,13 +955,11 @@ function initVariedShapes() {
       if (data.x <= 0 || data.x >= data.maxX) {
         data.vx = -data.vx;
         data.x = Math.max(0, Math.min(data.maxX, data.x));
-        console.log('Shape', index, 'bounced off wall X');
       }
 
       if (data.y <= 0 || data.y >= data.maxY) {
         data.vy = -data.vy;
         data.y = Math.max(0, Math.min(data.maxY, data.y));
-        console.log('Shape', index, 'bounced off wall Y');
       }
 
       // Update rotation
@@ -980,16 +975,7 @@ function initVariedShapes() {
   }
 
   // Start animation
-  console.log('Starting animation loop...');
   animateVariedShapes();
-
-  // Test animation - simple movement
-  setTimeout(() => {
-    console.log('Testing shape movement...');
-    shapeData.forEach((data, index) => {
-      console.log(`Shape ${index}: x=${data.x}, y=${data.y}, vx=${data.vx}, vy=${data.vy}`);
-    });
-  }, 1000);
 
   // Add collision detection
   function checkVariedCollisions() {
@@ -1037,8 +1023,6 @@ function initVariedShapes() {
             // Apply scale changes
             shape1.element.style.transform = `rotate(${shape1.rotation}deg) scale(${shape1.scale})`;
             shape2.element.style.transform = `rotate(${shape2.rotation}deg) scale(${shape2.scale})`;
-
-            console.log('Collision detected! Shape1 scale:', shape1.scale, 'Shape2 scale:', shape2.scale);
           }
         }
       }
@@ -1058,14 +1042,22 @@ function initVariedShapes() {
 
         // Apply scale change
         data.element.style.transform = `rotate(${data.rotation}deg) scale(${data.scale})`;
-
-        console.log('Shape shrinking to scale:', data.scale);
       }
     });
   }, 2000); // Check every 2 seconds
 
-  console.log('Varied shapes animation initialized with', shapeData.length, 'shapes');
+  // Handle window resize
+  let animationRunning = true;
+
+  window.addEventListener('resize', () => {
+    if (window.innerWidth < 800 && animationRunning) {
+      // Stop animation on small screens
+      animationRunning = false;
+      container.style.display = 'none';
+    } else if (window.innerWidth >= 800 && !animationRunning) {
+      // Resume animation on large screens
+      animationRunning = true;
+      container.style.display = 'block';
+    }
+  });
 }
-
-
-

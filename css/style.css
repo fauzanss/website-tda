@@ -71,7 +71,7 @@ html {
   backdrop-filter: blur(15px);
   border-bottom: 1px solid rgba(220, 107, 4, 0.3);
   transition: all 0.3s ease;
-  padding: 1rem 0;
+  /* padding: 1rem 0; */
   box-shadow: 0 4px 30px rgba(0, 0, 0, 0.15);
   position: fixed;
   top: 0;
@@ -141,7 +141,7 @@ html {
 }
 
 .navbar-logo {
-  height: 40px;
+  height: 70px;
   width: auto;
   filter: brightness(1) invert(0);
   transition: all 0.3s ease;
@@ -934,19 +934,27 @@ html {
 
 .client-img {
   max-width: 150px;
+  max-height: 80px;
+  width: auto;
   height: auto;
+  object-fit: contain;
   border-radius: 10px;
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
   transition: all 0.3s ease;
-  filter: grayscale(100%);
-  opacity: 0.7;
+  filter: grayscale(0%);
+  opacity: 1;
 }
 
 .client-img:hover {
-  filter: grayscale(0%);
-  opacity: 1;
   transform: scale(1.05);
   box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Specific adjustments for KIS logo if needed */
+.client-img[src*="kis-logo"] {
+  max-width: 150px;
+  max-height: 80px;
+  object-fit: contain;
 }
 
 /* Contact Section */

@@ -24,6 +24,9 @@ body {
   line-height: 1.6;
   color: #ffffff;
   background: linear-gradient(135deg, var(--ebony) 0%, var(--black-rock) 50%, var(--port-gore) 100%);
+  background-attachment: fixed;
+  background-size: cover;
+  background-repeat: no-repeat;
   overflow-x: hidden;
   position: relative;
   padding-top: 80px;
@@ -1611,6 +1614,14 @@ html {
 /* Responsive Design */
 @media (max-width: 768px) {
 
+  /* Ensure dark background on mobile */
+  body {
+    background: linear-gradient(135deg, var(--ebony) 0%, var(--black-rock) 50%, var(--port-gore) 100%) !important;
+    background-attachment: fixed !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+  }
+
   /* IT Animation Responsive */
   .binary-number {
     font-size: 12px;
@@ -1719,6 +1730,14 @@ html {
 }
 
 @media (max-width: 576px) {
+
+  /* Ensure dark background on small mobile */
+  body {
+    background: linear-gradient(135deg, var(--ebony) 0%, var(--black-rock) 50%, var(--port-gore) 100%) !important;
+    background-attachment: fixed !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+  }
 
   /* IT Animation Responsive */
   .binary-number {

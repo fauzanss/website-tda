@@ -10,78 +10,87 @@ const translations = {
     'Kontak': 'Kontak',
 
     // Hero Section
-    'YOUR DIGITAL TRANSFORMATION PARTNER': 'YOUR DIGITAL TRANSFORMATION PARTNER',
-    'Perusahaan teknologi informasi yang berkomitmen untuk mendorong transformasi digital di Indonesia. Berdiri dengan visi menjadi mitra terpercaya dalam solusi teknologi terdepan.': 'Perusahaan teknologi informasi yang berkomitmen untuk mendorong transformasi digital di Indonesia. Berdiri dengan visi menjadi mitra terpercaya dalam solusi teknologi terdepan.',
-    'Tahun Berdiri': 'Tahun Berdiri',
-    'Nomor SKT': 'Nomor SKT',
+    'Mitra Transformasi Digital': 'Mitra Transformasi Digital',
+    'Digital Transformation Partner': 'Mitra Transformasi Digital',
+    'Kami menghadirkan solusi IT praktis untuk membantu organisasi di Indonesia memodernisasi sistem, merapikan operasional, dan tumbuh dengan lebih yakin.': 'Kami menghadirkan solusi IT praktis untuk membantu organisasi di Indonesia memodernisasi sistem, merapikan operasional, dan tumbuh dengan lebih yakin.',
+    'Berdiri': 'Berdiri',
+    'Established': 'Berdiri',
+    'No. SKT': 'No. SKT',
+    'SKT No.': 'No. SKT',
     'Pelajari Lebih Lanjut': 'Pelajari Lebih Lanjut',
+    'Learn More': 'Pelajari Lebih Lanjut',
     'Portfolio': 'Portfolio',
     'Download Portfolio': 'Download Portfolio',
 
-    // Hero Visual Cards
-    'Digital Innovation': 'Inovasi Digital',
-    'Network Solutions': 'Solusi Jaringan',
-
     // About Section
     'Visi & Misi': 'Visi & Misi',
+    'Vision & Mission': 'Visi & Misi',
     'VISI': 'VISI',
-    'Menjadi perusahaan teknologi terdepan yang mengakselerasi transformasi digital di Indonesia, memberikan solusi IT yang inovatif dan terpercaya untuk mendukung kesuksesan bisnis di era digital.': 'Menjadi perusahaan teknologi terdepan yang mengakselerasi transformasi digital di Indonesia, memberikan solusi IT yang inovatif dan terpercaya untuk mendukung kesuksesan bisnis di era digital.',
-    'Memberikan Solusi IT Terpadu': 'Memberikan Solusi IT Terpadu',
-    'Menyediakan layanan hardware dan software yang berkualitas tinggi dengan dukungan teknis profesional': 'Menyediakan layanan hardware dan software yang berkualitas tinggi dengan dukungan teknis profesional',
-    'Mendorong Transformasi Digital': 'Mendorong Transformasi Digital',
-    'Mengimplementasikan teknologi ERP dan sistem informasi terdepan untuk produktivitas optimal': 'Mengimplementasikan teknologi ERP dan sistem informasi terdepan untuk produktivitas optimal',
-    'Mengembangkan Software & Aplikasi': 'Mengembangkan Software & Aplikasi',
-    'Membangun solusi teknologi custom yang inovatif untuk mendukung efisiensi bisnis': 'Membangun solusi teknologi custom yang inovatif untuk mendukung efisiensi bisnis',
-    'Membangun Kemitraan Strategis': 'Membangun Kemitraan Strategis',
-    'Menjalin kerjasama dengan vendor dan mitra teknologi terkemuka untuk memberikan solusi terbaik': 'Menjalin kerjasama dengan vendor dan mitra teknologi terkemuka untuk memberikan solusi terbaik',
+    'VISION': 'VISI',
+    'Menjadi mitra teknologi terpercaya yang mengakselerasi transformasi digital di Indonesia.': 'Menjadi mitra teknologi terpercaya yang mengakselerasi transformasi digital di Indonesia.',
+    'Solusi IT Terpadu': 'Solusi IT Terpadu',
+    'Integrated IT Solutions': 'Solusi IT Terpadu',
+    'Layanan hardware dan software andal dengan dukungan teknis profesional.': 'Layanan hardware dan software andal dengan dukungan teknis profesional.',
+    'Transformasi Digital': 'Transformasi Digital',
+    'Digital Transformation': 'Transformasi Digital',
+    'ERP dan sistem informasi untuk meningkatkan produktivitas dan pengambilan keputusan.': 'ERP dan sistem informasi untuk meningkatkan produktivitas dan pengambilan keputusan.',
+    'Software Custom': 'Software Custom',
+    'Custom Software': 'Software Custom',
+    'Aplikasi yang dibangun sesuai alur kerja dan kebutuhan bisnis Anda.': 'Aplikasi yang dibangun sesuai alur kerja dan kebutuhan bisnis Anda.',
+    'Kemitraan Strategis': 'Kemitraan Strategis',
+    'Strategic Partnerships': 'Kemitraan Strategis',
+    'Aliansi vendor kuat untuk menghadirkan teknologi yang teruji dan scalable.': 'Aliansi vendor kuat untuk menghadirkan teknologi yang teruji dan scalable.',
 
     // Services Section
     'Layanan Kami': 'Layanan Kami',
-    'Solusi teknologi komprehensif untuk transformasi digital bisnis Anda': 'Solusi teknologi komprehensif untuk transformasi digital bisnis Anda',
+    'Our Services': 'Layanan Kami',
+    'Layanan teknologi end-to-end untuk hasil bisnis yang terukur.': 'Layanan teknologi end-to-end untuk hasil bisnis yang terukur.',
     'Enterprise Resource Planning': 'Enterprise Resource Planning',
-    'Sistem ERP terintegrasi untuk optimasi bisnis dengan implementasi, pengembangan custom, dan dukungan teknis berkelanjutan.': 'Sistem ERP terintegrasi untuk optimasi bisnis dengan implementasi, pengembangan custom, dan dukungan teknis berkelanjutan.',
+    'Implementasi, kustomisasi, dan support ERP untuk menyatukan operasional bisnis Anda.': 'Implementasi, kustomisasi, dan support ERP untuk menyatukan operasional bisnis Anda.',
     'Support & Pemeliharaan': 'Support & Pemeliharaan',
-    'Dukungan teknis 24/7, pemeliharaan sistem berkelanjutan, dan monitoring performa untuk memastikan operasional yang optimal.': 'Dukungan teknis 24/7, pemeliharaan sistem berkelanjutan, dan monitoring performa untuk memastikan operasional yang optimal.',
-    'Pengembangan Software & Aplikasi': 'Pengembangan Software & Aplikasi',
-    'Pengembangan software custom, aplikasi web, dan sistem informasi sesuai kebutuhan bisnis dengan teknologi terdepan.': 'Pengembangan software custom, aplikasi web, dan sistem informasi sesuai kebutuhan bisnis dengan teknologi terdepan.',
-    'Konsultasi IT & Solusi': 'Konsultasi IT & Solusi',
-    'Konsultasi transformasi digital, perencanaan infrastruktur IT, dan solusi teknologi terdepan untuk mendukung pertumbuhan bisnis.': 'Konsultasi transformasi digital, perencanaan infrastruktur IT, dan solusi teknologi terdepan untuk mendukung pertumbuhan bisnis.',
-    'Pengadaan Hardware & Supply': 'Pengadaan Hardware & Supply',
-    'Solusi lengkap pengadaan perangkat komputer, server, dan perangkat jaringan berkualitas tinggi dengan garansi resmi.': 'Solusi lengkap pengadaan perangkat komputer, server, dan perangkat jaringan berkualitas tinggi dengan garansi resmi.',
+    'Support & Maintenance': 'Support & Pemeliharaan',
+    'Dukungan teknis dan perawatan sistem berkelanjutan agar operasional tetap lancar.': 'Dukungan teknis dan perawatan sistem berkelanjutan agar operasional tetap lancar.',
+    'Pengembangan Software': 'Pengembangan Software',
+    'Software Development': 'Pengembangan Software',
+    'Software dan aplikasi web custom sesuai kebutuhan bisnis Anda.': 'Software dan aplikasi web custom sesuai kebutuhan bisnis Anda.',
+    'Konsultasi IT': 'Konsultasi IT',
+    'IT Consulting': 'Konsultasi IT',
+    'Konsultasi strategis untuk infrastruktur, roadmap, dan transformasi digital.': 'Konsultasi strategis untuk infrastruktur, roadmap, dan transformasi digital.',
+    'Pengadaan Hardware': 'Pengadaan Hardware',
+    'Hardware Procurement': 'Pengadaan Hardware',
+    'Pengadaan komputer, server, dan perangkat jaringan berkualitas dengan garansi resmi.': 'Pengadaan komputer, server, dan perangkat jaringan berkualitas dengan garansi resmi.',
 
     // Process Section
-    'Proses Kerja': 'Proses Kerja',
-    'Metodologi kerja yang sistematis dan terstruktur': 'Metodologi kerja yang sistematis dan terstruktur',
-    'Analisa Kebutuhan Bisnis': 'Analisa Kebutuhan Bisnis',
-    'Menganalisis kebutuhan dan tujuan bisnis untuk menentukan solusi teknologi yang tepat': 'Menganalisis kebutuhan dan tujuan bisnis untuk menentukan solusi teknologi yang tepat',
-    'Design Arsitektur Jaringan': 'Design Arsitektur Jaringan',
-    'Merancang arsitektur jaringan yang optimal sesuai dengan kebutuhan bisnis': 'Merancang arsitektur jaringan yang optimal sesuai dengan kebutuhan bisnis',
-    'Survey Lokasi Implementasi': 'Survey Lokasi Implementasi',
-    'Melakukan survey lokasi untuk memastikan implementasi yang tepat dan efisien': 'Melakukan survey lokasi untuk memastikan implementasi yang tepat dan efisien',
-    'Instalasi Konfigurasi Optimal': 'Instalasi Konfigurasi Optimal',
-    'Melakukan instalasi dan konfigurasi sistem dengan pengaturan yang optimal': 'Melakukan instalasi dan konfigurasi sistem dengan pengaturan yang optimal',
-    'Implementasi Sistem Teknologi': 'Implementasi Sistem Teknologi',
-    'Mengimplementasikan sistem teknologi sesuai dengan rancangan yang telah dibuat': 'Mengimplementasikan sistem teknologi sesuai dengan rancangan yang telah dibuat',
-    'Support Pemeliharaan Berkelanjutan': 'Support Pemeliharaan Berkelanjutan',
-    'Memberikan dukungan dan pemeliharaan berkelanjutan untuk memastikan sistem berjalan optimal': 'Memberikan dukungan dan pemeliharaan berkelanjutan untuk memastikan sistem berjalan optimal',
+    'Cara Kami Bekerja': 'Cara Kami Bekerja',
+    'How We Work': 'Cara Kami Bekerja',
+    'Model kerja terfokus dari analisa hingga dukungan berkelanjutan.': 'Model kerja terfokus dari analisa hingga dukungan berkelanjutan.',
+    'Analisa Kebutuhan': 'Analisa Kebutuhan',
+    'Needs Analysis': 'Analisa Kebutuhan',
+    'Kami memetakan tujuan, batasan, dan prioritas bisnis untuk menentukan lingkup solusi yang tepat.': 'Kami memetakan tujuan, batasan, dan prioritas bisnis untuk menentukan lingkup solusi yang tepat.',
+    'Desain Solusi': 'Desain Solusi',
+    'Solution Design': 'Desain Solusi',
+    'Kami merancang arsitektur, alur kerja, dan rencana implementasi sesuai lingkungan Anda.': 'Kami merancang arsitektur, alur kerja, dan rencana implementasi sesuai lingkungan Anda.',
+    'Implementasi': 'Implementasi',
+    'Implementation': 'Implementasi',
+    'Kami memasang, mengonfigurasi, dan memvalidasi sistem dengan rollout terkontrol dan acceptance yang jelas.': 'Kami memasang, mengonfigurasi, dan memvalidasi sistem dengan rollout terkontrol dan acceptance yang jelas.',
+    'Support Berkelanjutan': 'Support Berkelanjutan',
+    'Ongoing Support': 'Support Berkelanjutan',
+    'Kami menyediakan dukungan dan pemeliharaan berkelanjutan agar sistem tetap andal dan optimal.': 'Kami menyediakan dukungan dan pemeliharaan berkelanjutan agar sistem tetap andal dan optimal.',
 
     // Partners Section
-    'Mitra Kerjasama & Klien Kami': 'Mitra Kerjasama & Klien Kami',
-    'Network Solutions Partner': 'Mitra Solusi Jaringan',
-    'Enterprise Networking': 'Jaringan Enterprise',
-    'Data Center Solutions': 'Solusi Data Center',
-    'Cloud Infrastructure': 'Infrastruktur Cloud',
-    'Mitra Teknologi Terkemuka': 'Mitra Teknologi Terkemuka',
-    'Berkolaborasi dengan vendor teknologi terdepan untuk memberikan solusi terbaik kepada klien kami.': 'Berkolaborasi dengan vendor teknologi terdepan untuk memberikan solusi terbaik kepada klien kami.',
     'Klien Kami': 'Klien Kami',
+    'Our Clients': 'Klien Kami',
 
     // Contact Section
     'Kontak Kami': 'Kontak Kami',
-    'Hubungi kami untuk konsultasi dan solusi teknologi terbaik': 'Hubungi kami untuk konsultasi dan solusi teknologi terbaik',
+    'Contact Us': 'Kontak Kami',
+    'Mari diskusikan solusi teknologi yang tepat untuk organisasi Anda.': 'Mari diskusikan solusi teknologi yang tepat untuk organisasi Anda.',
     'Alamat': 'Alamat',
+    'Address': 'Alamat',
 
     // Footer
-    '&copy; 2025 PT Transformasi Digital Abadi. All rights reserved.': '&copy; 2025 PT Transformasi Digital Abadi. Semua hak dilindungi.'
+    '&copy; 2026 PT Transformasi Digital Abadi. All rights reserved.': '&copy; 2026 PT Transformasi Digital Abadi. Semua hak dilindungi.',
+    '&copy; 2026 PT Transformasi Digital Abadi. Semua hak dilindungi.': '&copy; 2026 PT Transformasi Digital Abadi. Semua hak dilindungi.'
   },
 
   en: {
@@ -92,80 +101,95 @@ const translations = {
     'Proses': 'Process',
     'Mitra': 'Partners',
     'Kontak': 'Contact',
+    'Home': 'Home',
+    'About': 'About',
+    'Services': 'Services',
+    'Process': 'Process',
+    'Partners': 'Partners',
+    'Contact': 'Contact',
 
     // Hero Section
-    'YOUR DIGITAL TRANSFORMATION PARTNER': 'YOUR DIGITAL TRANSFORMATION PARTNER',
-    'Perusahaan teknologi informasi yang berkomitmen untuk mendorong transformasi digital di Indonesia. Berdiri dengan visi menjadi mitra terpercaya dalam solusi teknologi terdepan.': 'Information technology company committed to driving digital transformation in Indonesia. Established with a vision to become a trusted partner in leading technology solutions.',
-    'Tahun Berdiri': 'Established Year',
-    'Nomor SKT': 'SKT Number',
+    'Mitra Transformasi Digital': 'Digital Transformation Partner',
+    'Digital Transformation Partner': 'Digital Transformation Partner',
+    'Kami menghadirkan solusi IT praktis untuk membantu organisasi di Indonesia memodernisasi sistem, merapikan operasional, dan tumbuh dengan lebih yakin.': 'We deliver practical IT solutions that help Indonesian organizations modernize systems, streamline operations, and grow with confidence.',
+    'Berdiri': 'Established',
+    'Established': 'Established',
+    'No. SKT': 'SKT No.',
+    'SKT No.': 'SKT No.',
     'Pelajari Lebih Lanjut': 'Learn More',
+    'Learn More': 'Learn More',
     'Portfolio': 'Portfolio',
     'Download Portfolio': 'Download Portfolio',
 
-    // Hero Visual Cards
-    'Digital Innovation': 'Digital Innovation',
-    'Network Solutions': 'Network Solutions',
-
     // About Section
     'Visi & Misi': 'Vision & Mission',
+    'Vision & Mission': 'Vision & Mission',
     'VISI': 'VISION',
-    'Menjadi perusahaan teknologi terdepan yang mengakselerasi transformasi digital di Indonesia, memberikan solusi IT yang inovatif dan terpercaya untuk mendukung kesuksesan bisnis di era digital.': 'To become a leading technology company that accelerates digital transformation in Indonesia, providing innovative and trusted IT solutions to support business success in the digital era.',
-    'Memberikan Solusi IT Terpadu': 'Provide Integrated IT Solutions',
-    'Menyediakan layanan hardware dan software yang berkualitas tinggi dengan dukungan teknis profesional': 'Providing high-quality hardware and software services with professional technical support',
-    'Mendorong Transformasi Digital': 'Drive Digital Transformation',
-    'Mengimplementasikan teknologi ERP dan sistem informasi terdepan untuk produktivitas optimal': 'Implementing leading ERP technology and information systems for optimal productivity',
-    'Mengembangkan Software & Aplikasi': 'Develop Software & Applications',
-    'Membangun solusi teknologi custom yang inovatif untuk mendukung efisiensi bisnis': 'Building innovative custom technology solutions to support business efficiency',
-    'Membangun Kemitraan Strategis': 'Build Strategic Partnerships',
-    'Menjalin kerjasama dengan vendor dan mitra teknologi terkemuka untuk memberikan solusi terbaik': 'Establishing partnerships with leading technology vendors and partners to provide the best solutions',
+    'VISION': 'VISION',
+    'Menjadi mitra teknologi terpercaya yang mengakselerasi transformasi digital di Indonesia.': 'To be a trusted technology partner that accelerates digital transformation across Indonesia.',
+    'Solusi IT Terpadu': 'Integrated IT Solutions',
+    'Integrated IT Solutions': 'Integrated IT Solutions',
+    'Layanan hardware dan software andal dengan dukungan teknis profesional.': 'Reliable hardware and software services with professional technical support.',
+    'Transformasi Digital': 'Digital Transformation',
+    'Digital Transformation': 'Digital Transformation',
+    'ERP dan sistem informasi untuk meningkatkan produktivitas dan pengambilan keputusan.': 'ERP and information systems that improve productivity and decision-making.',
+    'Software Custom': 'Custom Software',
+    'Custom Software': 'Custom Software',
+    'Aplikasi yang dibangun sesuai alur kerja dan kebutuhan bisnis Anda.': 'Purpose-built applications tailored to your business workflows.',
+    'Kemitraan Strategis': 'Strategic Partnerships',
+    'Strategic Partnerships': 'Strategic Partnerships',
+    'Aliansi vendor kuat untuk menghadirkan teknologi yang teruji dan scalable.': 'Strong vendor alliances to deliver proven, scalable technology.',
 
     // Services Section
     'Layanan Kami': 'Our Services',
-    'Solusi teknologi komprehensif untuk transformasi digital bisnis Anda': 'Comprehensive technology solutions for your business digital transformation',
+    'Our Services': 'Our Services',
+    'Layanan teknologi end-to-end untuk hasil bisnis yang terukur.': 'End-to-end technology services for measurable business outcomes.',
     'Enterprise Resource Planning': 'Enterprise Resource Planning',
-    'Sistem ERP terintegrasi untuk optimasi bisnis dengan implementasi, pengembangan custom, dan dukungan teknis berkelanjutan.': 'Integrated ERP system for business optimization with implementation, custom development, and ongoing technical support.',
+    'Implementasi, kustomisasi, dan support ERP untuk menyatukan operasional bisnis Anda.': 'ERP implementation, customization, and support to unify your business operations.',
     'Support & Pemeliharaan': 'Support & Maintenance',
-    'Dukungan teknis 24/7, pemeliharaan sistem berkelanjutan, dan monitoring performa untuk memastikan operasional yang optimal.': '24/7 technical support, ongoing system maintenance, and performance monitoring to ensure optimal operations.',
-    'Pengembangan Software & Aplikasi': 'Software & Application Development',
-    'Pengembangan software custom, aplikasi web, dan sistem informasi sesuai kebutuhan bisnis dengan teknologi terdepan.': 'Custom software development, web applications, and information systems according to business needs with leading technology.',
-    'Konsultasi IT & Solusi': 'IT Consultation & Solutions',
-    'Konsultasi transformasi digital, perencanaan infrastruktur IT, dan solusi teknologi terdepan untuk mendukung pertumbuhan bisnis.': 'Digital transformation consultation, IT infrastructure planning, and leading technology solutions to support business growth.',
-    'Pengadaan Hardware & Supply': 'Hardware Procurement & Supply',
-    'Solusi lengkap pengadaan perangkat komputer, server, dan perangkat jaringan berkualitas tinggi dengan garansi resmi.': 'Complete solution for procurement of computers, servers, and high-quality networking equipment with official warranty.',
+    'Support & Maintenance': 'Support & Maintenance',
+    'Dukungan teknis dan perawatan sistem berkelanjutan agar operasional tetap lancar.': 'Continuous technical support and system care to keep operations running smoothly.',
+    'Pengembangan Software': 'Software Development',
+    'Software Development': 'Software Development',
+    'Software dan aplikasi web custom sesuai kebutuhan bisnis Anda.': 'Custom software and web applications built around your business requirements.',
+    'Konsultasi IT': 'IT Consulting',
+    'IT Consulting': 'IT Consulting',
+    'Konsultasi strategis untuk infrastruktur, roadmap, dan transformasi digital.': 'Clear advisory on digital strategy, infrastructure, and technology roadmaps.',
+    'Pengadaan Hardware': 'Hardware Procurement',
+    'Hardware Procurement': 'Hardware Procurement',
+    'Pengadaan komputer, server, dan perangkat jaringan berkualitas dengan garansi resmi.': 'Quality computers, servers, and network equipment with official warranty.',
 
     // Process Section
-    'Proses Kerja': 'Work Process',
-    'Metodologi kerja yang sistematis dan terstruktur': 'Systematic and structured work methodology',
-    'Analisa Kebutuhan Bisnis': 'Business Needs Analysis',
-    'Menganalisis kebutuhan dan tujuan bisnis untuk menentukan solusi teknologi yang tepat': 'Analyzing business needs and objectives to determine the right technology solutions',
-    'Design Arsitektur Jaringan': 'Network Architecture Design',
-    'Merancang arsitektur jaringan yang optimal sesuai dengan kebutuhan bisnis': 'Designing optimal network architecture according to business needs',
-    'Survey Lokasi Implementasi': 'Implementation Location Survey',
-    'Melakukan survey lokasi untuk memastikan implementasi yang tepat dan efisien': 'Conducting location surveys to ensure proper and efficient implementation',
-    'Instalasi Konfigurasi Optimal': 'Optimal Installation Configuration',
-    'Melakukan instalasi dan konfigurasi sistem dengan pengaturan yang optimal': 'Performing system installation and configuration with optimal settings',
-    'Implementasi Sistem Teknologi': 'Technology System Implementation',
-    'Mengimplementasikan sistem teknologi sesuai dengan rancangan yang telah dibuat': 'Implementing technology systems according to the designed plan',
-    'Support Pemeliharaan Berkelanjutan': 'Ongoing Support & Maintenance',
-    'Memberikan dukungan dan pemeliharaan berkelanjutan untuk memastikan sistem berjalan optimal': 'Providing ongoing support and maintenance to ensure optimal system operation',
+    'Cara Kami Bekerja': 'How We Work',
+    'How We Work': 'How We Work',
+    'Model kerja terfokus dari analisa hingga dukungan berkelanjutan.': 'A focused delivery model from discovery to ongoing support.',
+    'Analisa Kebutuhan': 'Needs Analysis',
+    'Needs Analysis': 'Needs Analysis',
+    'Kami memetakan tujuan, batasan, dan prioritas bisnis untuk menentukan lingkup solusi yang tepat.': 'We map business goals, constraints, and priorities to define the right solution scope.',
+    'Desain Solusi': 'Solution Design',
+    'Solution Design': 'Solution Design',
+    'Kami merancang arsitektur, alur kerja, dan rencana implementasi sesuai lingkungan Anda.': 'We design architecture, workflows, and implementation plans aligned to your environment.',
+    'Implementasi': 'Implementation',
+    'Implementation': 'Implementation',
+    'Kami memasang, mengonfigurasi, dan memvalidasi sistem dengan rollout terkontrol dan acceptance yang jelas.': 'We deploy, configure, and validate systems with controlled rollout and clear acceptance.',
+    'Support Berkelanjutan': 'Ongoing Support',
+    'Ongoing Support': 'Ongoing Support',
+    'Kami menyediakan dukungan dan pemeliharaan berkelanjutan agar sistem tetap andal dan optimal.': 'We provide continuous support and maintenance so your systems stay reliable and optimized.',
 
     // Partners Section
-    'Mitra Kerjasama & Klien Kami': 'Our Partners & Clients',
-    'Network Solutions Partner': 'Network Solutions Partner',
-    'Enterprise Networking': 'Enterprise Networking',
-    'Data Center Solutions': 'Data Center Solutions',
-    'Cloud Infrastructure': 'Cloud Infrastructure',
-    'Mitra Teknologi Terkemuka': 'Leading Technology Partners',
-    'Berkolaborasi dengan vendor teknologi terdepan untuk memberikan solusi terbaik kepada klien kami.': 'Collaborating with leading technology vendors to provide the best solutions to our clients.',
     'Klien Kami': 'Our Clients',
+    'Our Clients': 'Our Clients',
 
     // Contact Section
     'Kontak Kami': 'Contact Us',
-    'Hubungi kami untuk konsultasi dan solusi teknologi terbaik': 'Contact us for consultation and the best technology solutions',
+    'Contact Us': 'Contact Us',
+    'Mari diskusikan solusi teknologi yang tepat untuk organisasi Anda.': 'Let\'s discuss the right technology solution for your organization.',
     'Alamat': 'Address',
+    'Address': 'Address',
 
     // Footer
-    '&copy; 2025 PT Transformasi Digital Abadi. All rights reserved.': '&copy; 2025 PT Transformasi Digital Abadi. All rights reserved.'
+    '&copy; 2026 PT Transformasi Digital Abadi. All rights reserved.': '&copy; 2026 PT Transformasi Digital Abadi. All rights reserved.',
+    '&copy; 2026 PT Transformasi Digital Abadi. Semua hak dilindungi.': '&copy; 2026 PT Transformasi Digital Abadi. All rights reserved.'
   }
 };
 
@@ -597,19 +621,15 @@ function updateLanguage(lang) {
   const elements = document.querySelectorAll('[data-en][data-id]');
 
   elements.forEach(element => {
-    const currentText = element.textContent.trim().replace(/\s+/g, ' ');
-    let translation = null;
+    const attrTranslation = element.getAttribute(`data-${lang}`);
+    let translation = attrTranslation || null;
 
-    // Try to find translation by current text (normalized)
-    if (translations[lang][currentText]) {
-      translation = translations[lang][currentText];
-    } else {
-      // Try to find translation by data attribute
-      const dataKey = element.getAttribute(`data-${lang}`);
-      if (dataKey && translations[lang][dataKey]) {
-        translation = translations[lang][dataKey];
+    if (!translation) {
+      const currentText = element.textContent.trim().replace(/\s+/g, ' ');
+
+      if (translations[lang][currentText]) {
+        translation = translations[lang][currentText];
       } else {
-        // Try to find translation by matching partial text
         for (const [key, value] of Object.entries(translations[lang])) {
           if (currentText.includes(key) || key.includes(currentText)) {
             translation = value;
@@ -629,7 +649,7 @@ function updateLanguage(lang) {
         element.style.animation = 'typing 1.5s steps(40, end)';
       }
     } else {
-      console.log('No translation found for:', currentText);
+      console.log('No translation found for:', element.textContent.trim());
     }
   });
 
